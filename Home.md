@@ -47,3 +47,5 @@ PT 助手 Plus，为 Google Chrome 浏览器插件（Google Extensions），主�
 - 备份和恢复
 - 自定义插件
 
+## 对于开发人员
+- [如何本地测试项目](developer)

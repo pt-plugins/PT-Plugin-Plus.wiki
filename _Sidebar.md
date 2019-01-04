@@ -1,0 +1,15 @@
+## 如何安装
+
+- [从 Chrome 应用商店安装](./install/from-chrome-webstore)
+- [从压缩包加载](./install/from-zip)
+
+## 使用之前
+
+- [基本设置](./config/base)
+- [设置站点](./config/site)
+- [下载服务器设置](./config/download-client)
+
+## 开始使用
+
+- [如何一键推送](./use/how-to-send-torrent)
+- [如何搜索](./use/how-to-search)

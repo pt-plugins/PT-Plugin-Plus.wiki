@@ -24,3 +24,6 @@
 
 - Transmission
 - Synology Download Station
+- µTorrent
+- Deluge
+- qBittorrent `v4.1+`

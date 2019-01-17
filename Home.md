@@ -25,7 +25,6 @@ PT 助手 Plus，是一款 Google Chrome 浏览器插件（Google Extensions）�
   - 已支持：
     - 理论上支持所有原生 `NexusPHP` 架构的站点；
     - TTG；
-  - 计划中：
     - `Gazelle` 架构的站点；
 - 根据当前站点显示专属功能，如：
   - 封面模式浏览种子页面；
@@ -53,6 +52,9 @@ PT 助手 Plus，是一款 Google Chrome 浏览器插件（Google Extensions）�
 - 配置默认下载目录
 - 备份和恢复
 - 自定义插件
+
+## 常见问题
+- [常见问题](frequently-asked-questions)
 
 ## 对于开发人员
 - [如何本地测试项目](developer)

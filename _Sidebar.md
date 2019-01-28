@@ -13,3 +13,8 @@
 
 - [如何一键推送](how-to-send-torrent)
 - [如何搜索](how-to-search)
+
+## 进阶功能
+
+- [搜索入口定义](search-entry-definition)
+- [搜索方案定义](search-solution-definition)

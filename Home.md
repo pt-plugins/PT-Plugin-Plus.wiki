@@ -50,8 +50,9 @@ PT 助手 Plus，是一款 Google Chrome 浏览器插件（Google Extensions）�
 ## 进阶功能
 
 - 配置默认下载目录
-- 备份和恢复
 - 自定义插件
+- [搜索入口定义](search-entry-definition)
+- [搜索方案定义](search-solution-definition)
 
 ## 常见问题
 - [常见问题](frequently-asked-questions)

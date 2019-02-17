@@ -7,6 +7,7 @@
 - 在测试之前，请确认已安装：
   - nodejs
   - yarn
+- 推荐使用 [VSCode](https://code.visualstudio.com/Download) 进行开发
 
 ## 相关命令说明：
 
@@ -24,3 +25,12 @@
 
 - `yarn dev-s`
   - 运行后台测试，测试时需要运行后台支持
+
+- `yarn res`
+  - 编译并生成资源配置文件，首次运行 `yarn build` 或 `yarn dev` 之前需要执行该命令
+
+## 分支说明：
+
+项目当前存在两个分支：
+- `master`: 主分支，用于发布正式代码
+- `dev`: 开发分支，开发请在该分支下进行

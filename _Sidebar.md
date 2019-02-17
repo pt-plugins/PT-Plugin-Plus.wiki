@@ -13,3 +13,6 @@
 
 - [如何一键推送](how-to-send-torrent)
 - [如何搜索](how-to-search)
+
+## 其他
+- [已支持的站点列表](supported-sites)

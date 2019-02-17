@@ -22,11 +22,7 @@ PT 助手 Plus，是一款 Google Chrome 浏览器插件（Google Extensions）�
 - 显示默认下载服务器当前可用空间，目前已支持：
   - Transmission
 - 多站聚合搜索相同关键字的种子；
-  - 已支持：
-    - 理论上支持所有原生 `NexusPHP` 架构的站点；
-    - TTG；
-  - 计划中：
-    - `Gazelle` 架构的站点；
+  - 查看 [已支持的站点列表](supported-sites)
 - 根据当前站点显示专属功能，如：
   - 封面模式浏览种子页面；
 - 保存下载历史记录（默认关闭）；

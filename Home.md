@@ -1,6 +1,6 @@
 ## 关于
 
-PT 助手 Plus，是一款 Google Chrome 浏览器插件（Google Extensions），主要用于辅助下载 PT 站的种子。
+PT 助手 Plus，是一款 Google Chrome 和 Firefox 浏览器插件（Web Extensions），主要用于辅助下载 PT 站的种子。
 
 适用于各 PT 站，可使下载种子等各项操作变化更简单、快捷。配合下载服务器（如 Transmission、µTorrent 等），可一键下载指定的种子。
 
@@ -31,6 +31,7 @@ PT 助手 Plus，是一款 Google Chrome 浏览器插件（Google Extensions）�
 ## 如何安装
 
 - [从 Chrome 应用商店安装](install-from-chrome-webstore)
+- [从 Firefox Add-ons 安装](install-from-amo)
 - [从压缩包加载](install-from-zip)
 
 ## 使用之前

@@ -22,3 +22,7 @@
 
 ## 其他
 - [已支持的站点列表](supported-sites)
+
+## 常见问题
+- [常见问题](frequently-asked-questions)
+- [如何查看插件的操作过程](how-to-open-background-page)

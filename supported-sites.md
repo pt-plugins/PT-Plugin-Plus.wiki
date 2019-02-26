@@ -10,9 +10,12 @@
 
 ## NexusPHP
 - BTSCHOOL
+- BYRBT - @Rhilip
 - CHDBits
 - CMCT
+- HDArea - @lzl20110
 - HDChina
+- HDCity - @waldens
 - HDHome
 - HDSky
 - HDTime
@@ -20,13 +23,19 @@
 - M-Team
 - MeiHeZi
 - OpenCD
-- OurBits
+- OurBits - @Rhilip
 - PT99
+- PTHome - @waldens
 - PTer
+- TorrentCCF - @Rhilip
 - U2
+- hdstreet - @wyl219
 - keepfrds
-- 北洋园
+- 北洋园 - @tongyifan
+- 南洋PT - @Rhilip
 - 港知堂
+- 溪涧草堂PT - @Rhilip
+- 麦田PT - @Rhilip
 
 ## UNIT3D
 - DXDHD

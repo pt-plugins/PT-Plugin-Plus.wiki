@@ -1,12 +1,21 @@
 # 已支持站点
 
-## AvistaZ
+# AvistaZ
 - AvistaZ
 - ExoticaZ
+- PrivateHD - @bimzcy
 
 ## Gazelle
 - AlphaRatio
+- CGPeers - @bimzcy
+- GFXPeers - @bimzcy
 - JPopsuki
+- Oppaitime - @bimzcy
+- UHDBits - @bimzcy
+
+## IPTorrents
+- IPTorrents
+- TorrentsTD
 
 ## NexusPHP
 - BTSCHOOL
@@ -27,6 +36,7 @@
 - PT99
 - PTHome - @waldens
 - PTer
+- TLFBits - @waldens
 - TorrentCCF - @Rhilip
 - U2
 - hdstreet - @wyl219
@@ -35,12 +45,18 @@
 - 南洋PT - @Rhilip
 - 港知堂
 - 溪涧草堂PT - @Rhilip
+- 珞樱-WHUPT - @Rhilip
+- 葡萄 - @Rhilip
+- 蝴蝶-HUDBT - @Rhilip
 - 麦田PT - @Rhilip
 
 ## UNIT3D
+- Bluetopia - @bimzcy
 - DXDHD
+- HD4Free - @bimzcy
 
 ## 其他架构
+- HD-Torrents
 - TTG
 
 ------------------

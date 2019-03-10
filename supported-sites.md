@@ -1,6 +1,6 @@
 # 已支持站点
 
-# AvistaZ
+## AvistaZ
 - AvistaZ
 - ExoticaZ
 - PrivateHD - @bimzcy
@@ -22,6 +22,7 @@
 - BYRBT - @Rhilip
 - CHDBits
 - CMCT
+- HD4FANS - @lilungpo
 - HDArea - @lzl20110
 - HDChina
 - HDCity - @waldens

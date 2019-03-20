@@ -32,6 +32,7 @@
 - HDU
 - M-Team
 - MeiHeZi
+- NPUBits - @Rhilip
 - OpenCD
 - OurBits - @Rhilip
 - PT99
@@ -52,9 +53,14 @@
 - 麦田PT - @Rhilip
 
 ## UNIT3D
+- AsianCinema
 - Bluetopia - @bimzcy
 - DXDHD
 - HD4Free - @bimzcy
+
+## meanTorrent
+- HDPOST
+- MINE.pt
 
 ## 其他架构
 - HD-Torrents

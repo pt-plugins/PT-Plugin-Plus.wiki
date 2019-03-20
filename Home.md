@@ -17,9 +17,11 @@ PT 助手 Plus，是一款 Google Chrome 和 Firefox 浏览器插件（Web Exten
   - Deluge
   - qBittorrent `v4.1+`
   - ruTorrent
-- 比 RSS 更灵活的下载方式，可根据不同的站点发送到不同的默认服务器；
-- 批量下载当前页所有种子（`需要设置站点 passkey`）；
-- 批量复制当前页面所有种子的下载链接（`需要设置站点 passkey`）；
+- 比 RSS 更灵活的下载方式：
+  - 针对不同的站点发送到不同的下载服务器；
+  - 针对不同的站点、下载服务器设置不同的保存路径；
+- 批量下载当前页所有种子；
+- 批量复制当前页面所有种子的下载链接（`部分站点需要设置 passkey`）；
 - 显示默认下载服务器当前可用空间，目前已支持：
   - Transmission
 - 多站聚合搜索相同关键字的种子；
@@ -48,7 +50,7 @@ PT 助手 Plus，是一款 Google Chrome 和 Firefox 浏览器插件（Web Exten
 
 ## 进阶功能
 
-- 配置默认下载目录
+- [配置下载目录](config-download-path)
 - 自定义插件
 - [搜索入口定义](search-entry-definition)
 - [搜索方案定义](search-solution-definition)

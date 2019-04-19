@@ -7,15 +7,24 @@
 
 ## Gazelle
 - AlphaRatio
+- BTN - @ylxb2016
 - CGPeers - @bimzcy
+- DIC - @ylxb2016
 - GFXPeers - @bimzcy
 - JPopsuki
+- LzTr - @ylxb2016
+- OPS - @ylxb2016
 - Oppaitime - @bimzcy
+- RED - @ylxb2016
 - UHDBits - @bimzcy
 
 ## IPTorrents
 - IPTorrents
 - TorrentsTD
+
+## meanTorrent
+- HDPOST
+- MINE.pt
 
 ## NexusPHP
 - BTSCHOOL
@@ -30,12 +39,13 @@
 - HDSky
 - HDTime
 - HDU
+- JoyHD - @ylxb2016
 - M-Team
-- MeiHeZi
 - NPUBits - @Rhilip
 - OpenCD
 - OurBits - @Rhilip
 - PT99
+- PTDream - @iceyuamao0510
 - PTHome - @waldens
 - PTer
 - TLFBits - @waldens
@@ -45,9 +55,11 @@
 - keepfrds
 - 北洋园 - @tongyifan
 - 南洋PT - @Rhilip
+- 影客
 - 港知堂
 - 溪涧草堂PT - @Rhilip
 - 珞樱-WHUPT - @Rhilip
+- 百川PT - @tongyifan
 - 葡萄 - @Rhilip
 - 蝴蝶-HUDBT - @Rhilip
 - 麦田PT - @Rhilip
@@ -58,11 +70,8 @@
 - DXDHD
 - HD4Free - @bimzcy
 
-## meanTorrent
-- HDPOST
-- MINE.pt
-
 ## 其他架构
+- CCFBits - @Rhilip
 - HD-Torrents
 - TTG
 

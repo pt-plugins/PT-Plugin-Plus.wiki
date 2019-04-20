@@ -44,7 +44,7 @@
 |             | TorrentCCF  |    √     |          |    √     |    √     | @Rhilip        |
 |             | U2          |    √     |          |    √     |    √     |                |
 |             | hdstreet    |    √     |          |    √     |    √     | @wyl219        |
-|             | keepfrds    |    √     |          |    √     |    √     |                |
+|             | keepfrds    |    √     |    √     |    √     |    √     |                |
 |             | 北洋园      |    √     |    √     |    √     |    √     | @tongyifan     |
 |             | 南洋PT      |    √     |          |    √     |    √     | @Rhilip        |
 |             | 影客        |    √     |          |    √     |    √     |                |
@@ -60,7 +60,7 @@
 |             | DXDHD       |    √     |    →     |    √     |    √     |                |
 |             | HD4Free     |    √     |    →     |    √     |    √     | @bimzcy        |
 | 其他架构    | CCFBits     |    √     |          |    √     |    √     | @Rhilip        |
-|             | HD-Torrents |    √     |          |    ◐     |    √     |                |
+|             | HD-Torrents |    √     |    √     |    ◐     |    √     |                |
 |             | TTG         |    √     |    √     |    √     |    √     |                |
 
 ------------------

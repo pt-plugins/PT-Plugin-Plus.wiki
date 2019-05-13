@@ -8,7 +8,7 @@
 | Gazelle     | AlphaRatio  |    √     |          |    ◐     |    √     |                |
 |             | BTN         |    √     |          |    ◐     |    √     | @ylxb2016      |
 |             | CGPeers     |    √     |          |    ◐     |    √     | @bimzcy        |
-|             | DIC         |    √     |          |    →     |    →     | @ylxb2016      |
+|             | DIC         |    √     |          |    √     |    √     | @ylxb2016      |
 |             | JPopsuki    |    √     |          |    ◐     |    √     |                |
 |             | LzTr        |    √     |          |          |    √     | @ylxb2016      |
 |             | OPS         |    √     |          |          |    √     | @ylxb2016      |
@@ -40,6 +40,7 @@
 |             | PTDream     |    √     |          |    √     |    √     | @iceyuamao0510 |
 |             | PTHome      |    √     |    √     |    √     |    √     | @waldens       |
 |             | PTer        |    √     |    √     |    √     |    √     |                |
+|             | STSPT       |    √     |    √     |    √     |    √     | @middle2021    |
 |             | TLFBits     |    √     |          |    √     |    √     | @waldens       |
 |             | TorrentCCF  |    √     |          |    √     |    √     | @Rhilip        |
 |             | U2          |    √     |          |    √     |    √     |                |
@@ -55,10 +56,11 @@
 |             | 葡萄        |    √     |          |    √     |    √     | @Rhilip        |
 |             | 蝴蝶-HUDBT  |    √     |          |    √     |    √     | @Rhilip        |
 |             | 麦田PT      |    √     |          |    √     |    √     | @Rhilip        |
-| UNIT3D      | AsianCinema |    √     |    →     |    √     |    √     |                |
-|             | Bluetopia   |    √     |    →     |    √     |    √     | @bimzcy        |
-|             | DXDHD       |    √     |    →     |    √     |    √     |                |
-|             | HD4Free     |    √     |    →     |    √     |    √     | @bimzcy        |
+|             | 清影PT      |    √     |          |    √     |    √     | @bentleyxia    |
+| UNIT3D      | AsianCinema |    √     |    √     |    √     |    √     |                |
+|             | Bluetopia   |    √     |    √     |    √     |    √     | @bimzcy        |
+|             | DXDHD       |    √     |    √     |    √     |    √     |                |
+|             | HD4Free     |    √     |    √     |    √     |    √     | @bimzcy        |
 | 其他架构    | CCFBits     |    √     |          |    √     |    √     | @Rhilip        |
 |             | HD-Torrents |    √     |    √     |    ◐     |    √     |                |
 |             | TTG         |    √     |    √     |    √     |    √     |                |

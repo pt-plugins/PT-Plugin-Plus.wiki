@@ -2,7 +2,7 @@
 
 - [从 Chrome 应用商店安装](install-from-chrome-webstore)
 - [从 Firefox Add-ons 安装](install-from-amo)
-- [从压缩包加载](install-from-zip)
+- [从压缩包安装](install-from-zip)
 
 ## 使用之前
 

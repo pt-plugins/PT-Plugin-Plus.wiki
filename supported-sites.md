@@ -19,6 +19,7 @@
 |             | TorrentsTD  |    √     |    √     |    ◐     |    √     |                |
 | meanTorrent | HDPOST      |    √     |          |    √     |    √     |                |
 |             | MINE.pt     |    √     |          |    √     |    √     |                |
+|             | PTDream+    |    √     |          |    √     |    √     | @DXV5          |
 | NexusPHP    | BTSCHOOL    |    √     |    √     |    √     |    √     |                |
 |             | BYRBT       |    √     |    √     |    √     |    √     | @Rhilip        |
 |             | CHDBits     |    √     |    √     |    √     |    √     |                |
@@ -34,6 +35,7 @@
 |             | JoyHD       |    √     |    √     |    √     |    √     | @ylxb2016      |
 |             | M-Team      |    √     |    √     |    ◐     |    √     |                |
 |             | NPUBits     |    √     |          |    √     |    √     | @Rhilip        |
+|             | NicePT      |    √     |          |    √     |    √     | @DXV5          |
 |             | OpenCD      |    √     |          |    √     |    √     |                |
 |             | OurBits     |    √     |    √     |    √     |    √     | @Rhilip        |
 |             | PT99        |    √     |          |    √     |    √     |                |
@@ -48,7 +50,9 @@
 |             | keepfrds    |    √     |    √     |    √     |    √     |                |
 |             | 北洋园      |    √     |    √     |    √     |    √     | @tongyifan     |
 |             | 南洋PT      |    √     |          |    √     |    √     | @Rhilip        |
+|             | 圣城家园PT  |    √     |          |    √     |    √     | @DXV5          |
 |             | 影客        |    √     |          |    √     |    √     |                |
+|             | 清影PT      |    √     |          |    √     |    √     | @bentleyxia    |
 |             | 港知堂      |    √     |          |    √     |    √     |                |
 |             | 溪涧草堂PT  |    √     |          |    √     |    √     | @Rhilip        |
 |             | 珞樱-WHUPT  |    √     |          |    √     |    √     | @Rhilip        |
@@ -56,7 +60,6 @@
 |             | 葡萄        |    √     |          |    √     |    √     | @Rhilip        |
 |             | 蝴蝶-HUDBT  |    √     |          |    √     |    √     | @Rhilip        |
 |             | 麦田PT      |    √     |          |    √     |    √     | @Rhilip        |
-|             | 清影PT      |    √     |          |    √     |    √     | @bentleyxia    |
 | UNIT3D      | AsianCinema |    √     |    √     |    √     |    √     |                |
 |             | Bluetopia   |    √     |    √     |    √     |    √     | @bimzcy        |
 |             | DXDHD       |    √     |    √     |    √     |    √     |                |

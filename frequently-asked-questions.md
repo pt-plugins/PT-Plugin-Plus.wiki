@@ -15,13 +15,18 @@
 
 - 不会，所以助手只能搜索用户已经登录过的网站内容；
 
+## Q. 使用助手能帮助我防止“长时间未访问对应站点，而被清理”吗？
+
+- 可以。助手目前的种子搜索以及个人信息（自动或手动）更新都是通过浏览器后台请求对应站点相关页面。能更新对应站点的“最后访问时间”，从而避免被系统自动清理。
+
 ## Q. 为什么打开种子页面时，助手的图标很晚才显示出来或显示不出来？
 
 - 因为助手是在页面加载完成后才执行显示功能，如果页面中有外部连接，比如图片、字体等未加载完成，助手可能不会显示
 
-## Q. 为什么我不能使用助手提供的Google备份恢复功能？为什么从Google恢复失败？（[#49](https://github.com/ronggang/PT-Plugin-Plus/issues/49)）
+## Q. 为什么我不能使用助手提供的Google备份恢复功能？为什么从Google恢复失败？（[#49](https://github.com/ronggang/PT-Plugin-Plus/issues/49) [#125](https://github.com/ronggang/PT-Plugin-Plus/issues/125)）
 
-- 只有在Chrome应用市场中注册过的应用才可以使用Google提供的备份恢复功能，使用zip包安装的助手插件不支持Google同步。
+- ~~只有在Chrome应用市场中注册过的应用才可以使用Google提供的备份恢复功能，使用zip包安装的助手插件不支持Google同步。~~ （`v1.0.5`之后使用zip包安装的插件不再提供Google备份恢复按钮）
+- 插件通过Google备份恢复原理见 [此讨论](https://github.com/ronggang/PT-Plugin-Plus/issues/125#issuecomment-490086878) （感谢 @luckiestone ） ，请通过检查Chrome同步状态确定是否正常。
 
 ## Q. 为什么一键下载时会提示 `无效的种子文件` ？
 

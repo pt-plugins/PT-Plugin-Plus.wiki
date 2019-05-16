@@ -17,9 +17,9 @@
 |             | UHDBits     |    √     |          |          |    √     | @bimzcy        |
 | IPTorrents  | IPTorrents  |    √     |    √     |    ◐     |    √     |                |
 |             | TorrentsTD  |    √     |    √     |    ◐     |    √     |                |
-| meanTorrent | HDPOST      |    √     |          |    √     |    √     |                |
-|             | MINE.pt     |    √     |          |    √     |    √     |                |
-|             | PTDream+    |    √     |          |    √     |    √     | @DXV5          |
+| meanTorrent | HDPOST      |    √     |          |    ◐     |    √     |                |
+|             | MINE.pt     |    √     |          |    ◐     |    √     |                |
+|             | PTDream+    |    √     |          |    ◐     |    √     | @DXV5          |
 | NexusPHP    | BTSCHOOL    |    √     |    √     |    √     |    √     |                |
 |             | BYRBT       |    √     |    √     |    √     |    √     | @Rhilip        |
 |             | CHDBits     |    √     |    √     |    √     |    √     |                |

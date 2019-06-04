@@ -5,6 +5,7 @@
 | AvistaZ     | AvistaZ     |    √     |          |    ◐     |    √     |                |
 |             | ExoticaZ    |    √     |          |    ◐     |    √     |                |
 |             | PrivateHD   |    √     |          |    ◐     |    √     | @bimzcy        |
+| Discuz      | SkyeySnow   |    √     |          |    ◐     |    √     |                |
 | Gazelle     | AlphaRatio  |    √     |          |    ◐     |    √     |                |
 |             | BTN         |    √     |          |    ◐     |    √     | @ylxb2016      |
 |             | CGPeers     |    √     |          |    ◐     |    √     | @bimzcy        |
@@ -24,6 +25,7 @@
 |             | BYRBT       |    √     |    √     |    √     |    √     | @Rhilip        |
 |             | CHDBits     |    √     |    √     |    √     |    √     |                |
 |             | CMCT        |    √     |    √     |    √     |    √     |                |
+|             | Discfan     |    √     |          |    √     |    √     |                |
 |             | HD4FANS     |    √     |          |    √     |    √     | @lilungpo      |
 |             | HDArea      |    √     |    √     |    √     |    √     | @lzl20110      |
 |             | HDChina     |    √     |    √     |    √     |    √     |                |
@@ -53,7 +55,6 @@
 |             | 圣城家园PT  |    √     |          |    √     |    √     | @DXV5          |
 |             | 影客        |    √     |          |    √     |    √     |                |
 |             | 清影PT      |    √     |          |    √     |    √     | @bentleyxia    |
-|             | 港知堂      |    √     |          |    √     |    √     |                |
 |             | 溪涧草堂PT  |    √     |          |    √     |    √     | @Rhilip        |
 |             | 珞樱-WHUPT  |    √     |          |    √     |    √     | @Rhilip        |
 |             | 百川PT      |    √     |          |    √     |    √     | @tongyifan     |

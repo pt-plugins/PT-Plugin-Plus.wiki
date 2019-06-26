@@ -13,7 +13,7 @@
 |             | LzTr          |    √     |          |          |    √     | @ylxb2016      |
 |             | OPS           |    √     |          |          |    √     | @ylxb2016      |
 |             | Oppaitime     |    √     |          |          |    √     | @bimzcy        |
-|             | PTP           |    →     |    →     |    →     |    →     | @lengmianxia   |
+|             | PTP           |    √     |    √     |    √     |    √     | @lengmianxia   |
 |             | RED           |    √     |          |          |    √     | @ylxb2016      |
 |             | UHDBits       |    √     |          |          |    √     | @bimzcy        |
 | IPTorrents  | IPTorrents    |    √     |    √     |    ◐     |    √     |                |
@@ -62,7 +62,7 @@
 |             | 蝴蝶-HUDBT    |    √     |          |    √     |    √     | @Rhilip        |
 |             | 麦田PT        |    √     |          |    √     |    √     | @Rhilip        |
 | UNIT3D      | AsianCinema   |    √     |    √     |    √     |    √     |                |
-|             | BeyondHD      |    →     |    →     |    →     |    →     | @lengmianxia   |
+|             | BeyondHD      |    √     |    √     |    √     |    √     | @lengmianxia   |
 |             | Bluetopia     |    √     |    √     |    √     |    √     | @bimzcy        |
 |             | DXDHD         |    √     |    √     |    √     |    √     |                |
 |             | HD4Free       |    √     |    √     |    √     |    √     | @bimzcy        |

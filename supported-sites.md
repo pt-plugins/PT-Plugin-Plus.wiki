@@ -70,7 +70,7 @@
 |             | CCFBits       |    √     |          |    √     |    √     | @Rhilip        |
 |             | HD-Torrents   |    √     |    √     |    ◐     |    √     |                |
 |             | TTG           |    √     |    √     |    √     |    √     |                |
-|             | SkyeySnow     |    √     |          |    √     |    √     |                |
+|             | SkyeySnow     |    √     |          |    ◐     |    √     |                |
 
 ------------------
 > √ 表示已支持

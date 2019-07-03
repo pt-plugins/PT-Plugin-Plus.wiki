@@ -1,76 +1,79 @@
 # 已支持站点
 
-| 架构        | 站点          | 简单搜索 | IMDb搜索 | 个人信息 | 一键发送 | 协作者         |
-| ----------- | ------------- | :------: | :------: | :------: | :------: | -------------- |
-| AvistaZ     | AvistaZ       |    √     |          |    ◐     |    √     |                |
-|             | ExoticaZ      |    √     |          |    ◐     |    √     |                |
-|             | PrivateHD     |    √     |          |    ◐     |    √     | @bimzcy        |
-| Gazelle     | AlphaRatio    |    √     |          |    ◐     |    √     |                |
-|             | BTN           |    √     |          |    ◐     |    √     | @ylxb2016      |
-|             | CGPeers       |    √     |          |    ◐     |    √     | @bimzcy        |
-|             | DIC           |    √     |          |    √     |    √     | @ylxb2016      |
-|             | JPopsuki      |    √     |          |    ◐     |    √     |                |
-|             | LzTr          |    √     |          |          |    √     | @ylxb2016      |
-|             | OPS           |    √     |          |          |    √     | @ylxb2016      |
-|             | Oppaitime     |    √     |          |          |    √     | @bimzcy        |
-|             | PTP           |    √     |    √     |    √     |    √     | @lengmianxia   |
-|             | RED           |    √     |          |          |    √     | @ylxb2016      |
-|             | UHDBits       |    √     |          |          |    √     | @bimzcy        |
-| IPTorrents  | IPTorrents    |    √     |    √     |    ◐     |    √     |                |
-|             | TorrentsTD    |    √     |    √     |    ◐     |    √     |                |
-| meanTorrent | HDPOST        |    √     |          |    √     |    √     |                |
-|             | MINE.pt       |    √     |          |    √     |    √     |                |
-|             | PTDream+      |    √     |          |    √     |    √     | @DXV5          |
-| NexusPHP    | BTSCHOOL      |    √     |    √     |    √     |    √     |                |
-|             | BYRBT         |    √     |    √     |    √     |    √     | @Rhilip        |
-|             | CHDBits       |    √     |    √     |    √     |    √     |                |
-|             | CMCT          |    √     |    √     |    √     |    √     |                |
-|             | DiscFan       |    √     |          |    √     |    √     |                |
-|             | HD4FANS       |    √     |          |    √     |    √     | @lilungpo      |
-|             | HDArea        |    √     |    √     |    √     |    √     | @lzl20110      |
-|             | HDChina       |    √     |    √     |    √     |    √     |                |
-|             | HDCity        |    √     |          |    √     |    √     | @waldens       |
-|             | HDHome        |    √     |          |    √     |    √     |                |
-|             | HDSky         |    √     |    √     |    √     |    √     |                |
-|             | HDTime        |    √     |    √     |    √     |    √     |                |
-|             | HDU           |    √     |    √     |    √     |    √     |                |
-|             | JoyHD         |    √     |    √     |    √     |    √     | @ylxb2016      |
-|             | M-Team        |    √     |    √     |    ◐     |    √     |                |
-|             | NPUBits       |    √     |          |    √     |    √     | @Rhilip        |
-|             | NicePT        |    √     |          |    √     |    √     | @DXV5          |
-|             | OpenCD        |    √     |          |    √     |    √     |                |
-|             | OurBits       |    √     |    √     |    √     |    √     | @Rhilip        |
-|             | PT99          |    √     |          |    √     |    √     |                |
-|             | PTDream       |    √     |          |    √     |    √     | @iceyuamao0510 |
-|             | PTHome        |    √     |    √     |    √     |    √     | @waldens       |
-|             | PTer          |    √     |    √     |    √     |    √     |                |
-|             | STSPT         |    √     |    √     |    √     |    √     | @middle2021    |
-|             | TLFBits       |    √     |          |    √     |    √     | @waldens       |
-|             | TorrentCCF    |    √     |          |    √     |    √     | @Rhilip        |
-|             | U2            |    √     |          |    √     |    √     |                |
-|             | hdstreet      |    √     |          |    √     |    √     | @wyl219        |
-|             | keepfrds      |    √     |    √     |    √     |    √     |                |
-|             | 北洋园        |    √     |    √     |    √     |    √     | @tongyifan     |
-|             | 南洋PT        |    √     |          |    √     |    √     | @Rhilip        |
-|             | 圣城家园PT    |    √     |          |    √     |    √     | @DXV5          |
-|             | 影客          |    √     |          |    √     |    √     |                |
-|             | 清影PT        |    √     |          |    √     |    √     | @bentleyxia    |
-|             | 溪涧草堂PT    |    √     |          |    √     |    √     | @Rhilip        |
-|             | 珞樱-WHUPT    |    √     |          |    √     |    √     | @Rhilip        |
-|             | 百川PT        |    √     |          |    √     |    √     | @tongyifan     |
-|             | 葡萄          |    √     |          |    √     |    √     | @Rhilip        |
-|             | 蝴蝶-HUDBT    |    √     |          |    √     |    √     | @Rhilip        |
-|             | 麦田PT        |    √     |          |    √     |    √     | @Rhilip        |
-| UNIT3D      | AsianCinema   |    √     |    √     |    √     |    √     |                |
-|             | BeyondHD      |    √     |    √     |    √     |    √     | @lengmianxia   |
-|             | Bluetopia     |    √     |    √     |    √     |    √     | @bimzcy        |
-|             | DXDHD         |    √     |    √     |    √     |    √     |                |
-|             | HD4Free       |    √     |    √     |    √     |    √     | @bimzcy        |
-| 其他架构    | AnimeTorrents |    √     |    √     |    ◐     |    √     |                |
-|             | CCFBits       |    √     |          |    √     |    √     | @Rhilip        |
-|             | HD-Torrents   |    √     |    √     |    ◐     |    √     |                |
-|             | TTG           |    √     |    √     |    √     |    √     |                |
-|             | SkyeySnow     |    √     |          |    ◐     |    √     |                |
+| 架构           | 站点          | 简单搜索 | IMDb搜索 | 个人信息 | 一键发送 | 协作者            |
+| -------------- | ------------- | :------: | :------: | :------: | :------: | ----------------- |
+| AvistaZ        | AvistaZ       |    √     |          |    ◐     |    √     |                   |
+|                | ExoticaZ      |    √     |          |    ◐     |    √     |                   |
+|                | PrivateHD     |    √     |          |    ◐     |    √     | bimzcy            |
+| Discuz         | SkyeySnow     |    √     |          |    ◐     |    √     |                   |
+| Gazelle        | BTN           |    √     |          |    √     |    √     | ylxb2016, enigmaz |
+|                | GFXPeers      |    √     |          |    ◐     |    √     | bimzcy            |
+|                | JPopsuki      |    √     |          |    ◐     |    √     |                   |
+|                | LzTr          |    √     |          |    ◐     |    √     | ylxb2016          |
+|                | Oppaitime     |    √     |          |    ◐     |    √     | bimzcy            |
+|                | OPS           |    √     |          |    ◐     |    √     | ylxb2016          |
+|                | PTP           |    √     |    √     |    √     |    √     | lengmianxia       |
+|                | CGPeers       |    √     |          |    ◐     |    √     | bimzcy            |
+| GazelleJSONAPI | AlphaRatio    |    √     |          |    ◐     |    √     | enigamz           |
+|                | DIC           |    √     |          |    √     |    √     | ylxb2016, enigmaz |
+|                | RED           |    √     |          |    ◐     |    √     | ylxb2016, enigamz |
+|                | UHDBits       |    √     |    √     |    √     |    √     | bimzcy, enigamz   |
+| IPTorrents     | IPTorrents    |    √     |    √     |    ◐     |    √     |                   |
+|                | TorrentsTD    |    √     |    √     |    ◐     |    √     |                   |
+| meanTorrent    | HDPOST        |    √     |          |    ◐     |    √     |                   |
+|                | MINE.pt       |    √     |    √     |    ◐     |    √     |                   |
+|                | PTDream+      |    √     |          |    √     |    √     | DXV5              |
+| NexusPHP       | BYRBT         |    √     |    √     |    √     |    √     | Rhilip            |
+|                | CHDBits       |    √     |    √     |    √     |    √     |                   |
+|                | DiscFan       |    √     |          |    √     |    √     |                   |
+|                | TorrentCCF    |    √     |    √     |    √     |    √     | Rhilip            |
+|                | HDArea        |    √     |    √     |    √     |    √     | lzl20110          |
+|                | HDChina       |    √     |    √     |    √     |    √     |                   |
+|                | HDCity        |    √     |    √     |    √     |    √     | waldens           |
+|                | HDHome        |    √     |    √     |    √     |    √     |                   |
+|                | HDSky         |    √     |    √     |    √     |    √     |                   |
+|                | hdstreet      |    √     |    √     |    √     |    √     | wyl219            |
+|                | HDTime        |    √     |    √     |    √     |    √     |                   |
+|                | 清影PT        |    √     |    √     |    √     |    √     | bentleyxia        |
+|                | 蝴蝶-HUDBT    |    √     |    √     |    √     |    √     | Rhilip            |
+|                | JoyHD         |    √     |    √     |    √     |    √     | ylxb2016          |
+|                | MoeCat        |    √     |    √     |    √     |    √     | haig233           |
+|                | 南洋PT        |    √     |    √     |    √     |    √     | Rhilip            |
+|                | NicePT        |    √     |    √     |    √     |    √     | DXV5              |
+|                | NPUBits       |    √     |    √     |    √     |    √     | Rhilip            |
+|                | OpenCD        |    √     |          |    √     |    √     |                   |
+|                | OurBits       |    √     |    √     |    √     |    √     | Rhilip            |
+|                | BTSCHOOL      |    √     |    √     |    √     |    √     |                   |
+|                | TLFBits       |    √     |    √     |    √     |    √     | waldens           |
+|                | 百川PT        |    √     |    √     |    √     |    √     | tongyifan         |
+|                | HD4FANS       |    √     |    √     |    √     |    √     | lilungpo          |
+|                | HDU           |    √     |    √     |    √     |    √     |                   |
+|                | PT99          |    √     |    √     |    √     |    √     |                   |
+|                | keepfrds      |    √     |    √     |    √     |    √     |                   |
+|                | 麦田PT        |    √     |    √     |    √     |    √     | Rhilip            |
+|                | 葡萄          |    √     |    √     |    √     |    √     | Rhilip            |
+|                | 溪涧草堂PT    |    √     |    √     |    √     |    √     | Rhilip            |
+|                | PTer          |    √     |    √     |    √     |    √     |                   |
+|                | PTHome        |    √     |    √     |    √     |    √     | waldens           |
+|                | SSD           |    √     |    √     |    √     |    √     |                   |
+|                | STSPT         |    √     |    √     |    √     |    √     | middle2021        |
+|                | 北洋园        |    √     |    √     |    √     |    √     | tongyifan         |
+|                | M-Team        |    √     |    √     |    ◐     |    √     |                   |
+|                | U2            |    √     |    √     |    √     |    √     |                   |
+|                | 珞樱-WHUPT    |    √     |    √     |    √     |    √     | Rhilip            |
+|                | 圣城家园PT    |    √     |    √     |    √     |    √     | DXV5              |
+|                | CZ-PODZONE    |    √     |    √     |    √     |    √     | alen84204         |
+|                | PTDream       |    √     |    √     |    √     |    √     | iceyuamao0510     |
+|                | 影客          |    √     |          |    √     |    √     |                   |
+| UNIT3D         | AsianCinema   |    √     |    √     |    √     |    √     |                   |
+|                | BeyondHD      |    √     |    √     |    √     |    √     | lengmianxia       |
+|                | Bluetopia     |    √     |    √     |    √     |    √     | bimzcy            |
+|                | DXDHD         |    √     |    √     |    √     |    √     |                   |
+|                | HD4Free       |    √     |    √     |    √     |    √     | bimzcy            |
+| 其他架构       | AnimeTorrents |    √     |    √     |    ◐     |    √     |                   |
+|                | CCFBits       |    √     |          |    ◐     |    √     | Rhilip            |
+|                | HD-Torrents   |    √     |    √     |    ◐     |    √     |                   |
+|                | TTG           |    √     |    √     |    √     |    √     |                   |
 
 ------------------
 > √ 表示已支持

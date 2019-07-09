@@ -73,6 +73,7 @@
 | 其他架构       | AnimeTorrents |    √     |    √     |    ◐     |    √     |                   |
 |                | CCFBits       |    √     |          |    ◐     |    √     | Rhilip            |
 |                | HD-Torrents   |    √     |    √     |    ◐     |    √     |                   |
+|                | HDRoute       |    √     |    √     |    √     |    √     |                   |
 |                | TTG           |    √     |    √     |    √     |    √     |                   |
 
 ------------------

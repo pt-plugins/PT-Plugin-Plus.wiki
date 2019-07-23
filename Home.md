@@ -64,4 +64,4 @@ PT 助手 Plus，是一款 Google Chrome 和 Firefox 浏览器插件（Web Exten
 - [如何查看插件的操作过程](how-to-open-background-page)
 
 ## 对于开发人员
-- [如何本地测试项目](developer)
+- [开发指引](developer)

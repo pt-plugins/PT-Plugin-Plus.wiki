@@ -27,3 +27,6 @@
 ## 常见问题
 - [常见问题](frequently-asked-questions)
 - [如何查看插件的操作过程](how-to-open-background-page)
+
+## 开发人员
+- [开发指引](developer)

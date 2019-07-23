@@ -1,1 +1,1 @@
-[已发布版本](https://github.com/ronggang/PT-Plugin-Plus/releases) - [Wiki 首页](https://github.com/ronggang/PT-Plugin-Plus/wiki) - [常见问题](frequently-asked-questions) - [已支持的站点](supported-sites)
+[已发布版本](https://github.com/ronggang/PT-Plugin-Plus/releases) - [Wiki 首页](https://github.com/ronggang/PT-Plugin-Plus/wiki) - [常见问题](frequently-asked-questions) - [已支持的站点](supported-sites) - [开发指引](developer)

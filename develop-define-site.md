@@ -37,7 +37,7 @@
 
 | 内容        | 必需  | 说明                                                                                            |
 | ----------- | :---: | ----------------------------------------------------------------------------------------------- |
-| config.json |  是   | 站点的配置文件，详细说明参考 [config.json 文件描述](develop-define-site-config.md) 。                                                                                |
+| config.json |  是   | 站点的配置文件，详细说明参考 [config.json 文件描述](develop-define-site-config) 。                                                                                |
 | parser      |  否   | 解析器目录，会在打包时自动将该目录下的所有 js 文件内容生成到 config.js 文件中的 `parser` 字段中 |
 | xxxx.js     |  否   | 页面对应的脚本文件                                                                              |
 

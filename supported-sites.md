@@ -6,7 +6,8 @@
 |                | ExoticaZ      |    √     |          |    ◐     |    √     |                   |
 |                | PrivateHD     |    √     |          |    ◐     |    √     | bimzcy            |
 | Discuz         | SkyeySnow     |    √     |          |    ◐     |    √     |                   |
-| Gazelle        | BTN           |    √     |          |    √     |    √     | ylxb2016, enigmaz |
+| Gazelle        | AHD           |    √     |    √     |    √     |    √     |                   |
+|                | BTN           |    √     |          |    √     |    √     | ylxb2016, enigmaz |
 |                | GFXPeers      |    √     |          |    ◐     |    √     | bimzcy            |
 |                | JPopsuki      |    √     |          |    ◐     |    √     |                   |
 |                | LzTr          |    √     |          |    ◐     |    √     | ylxb2016          |
@@ -50,6 +51,7 @@
 |                | HDU           |    √     |    √     |    √     |    √     |                   |
 |                | PT99          |    √     |    √     |    √     |    √     |                   |
 |                | keepfrds      |    √     |    √     |    √     |    √     |                   |
+|                | M-Team        |    √     |    √     |    √     |    √     |                   |
 |                | 麦田PT        |    √     |    √     |    √     |    √     | Rhilip            |
 |                | 葡萄          |    √     |    √     |    √     |    √     | Rhilip            |
 |                | 溪涧草堂PT    |    √     |    √     |    √     |    √     | Rhilip            |
@@ -58,7 +60,6 @@
 |                | SSD           |    √     |    √     |    √     |    √     |                   |
 |                | STSPT         |    √     |    √     |    √     |    √     | middle2021        |
 |                | 北洋园        |    √     |    √     |    √     |    √     | tongyifan         |
-|                | M-Team        |    √     |    √     |    ◐     |    √     |                   |
 |                | U2            |    √     |    √     |    √     |    √     |                   |
 |                | 珞樱-WHUPT    |    √     |    √     |    √     |    √     | Rhilip            |
 |                | 圣城家园PT    |    √     |    √     |    √     |    √     | DXV5              |
@@ -73,6 +74,7 @@
 | 其他架构       | AnimeTorrents |    √     |    √     |    ◐     |    √     |                   |
 |                | CCFBits       |    √     |          |    ◐     |    √     | Rhilip            |
 |                | HD-Torrents   |    √     |    √     |    ◐     |    √     |                   |
+|                | HDB           |    √     |    √     |    √     |    √     |                   |
 |                | HDRoute       |    √     |    √     |    √     |    √     |                   |
 |                | TTG           |    √     |    √     |    √     |    √     |                   |
 

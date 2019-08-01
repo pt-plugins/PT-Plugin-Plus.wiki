@@ -125,6 +125,7 @@
 | requestMethod | string  |      | 请求使用的方法，可用值：`GET`, `POST` ；默认为 `GET`         |
 | requestData   | object  |      | `POST` 时需要额外附加的数据，可用关键字：<br>`$user.id$` ：当前用户id；<br>`$user.name$` ：当前用户名称；<br>例：<br>`{"userid": "$user.id$", "type": "seeding"}` |
 | merge         | boolean |      | 是否合并 `schema` 已定义的内容，默认为 `false`               |
+| parser        | string  |      | **1.1.2 新增**<br>用于解析数据的脚本文件路径；当指定该内容时，则执行该解析器，由解析器处理指定页面返回的内容，可用于请求多个页面等操作； |
 
 
 

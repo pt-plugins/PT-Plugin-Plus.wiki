@@ -35,11 +35,11 @@ PT 助手 Plus，是一款 Google Chrome 和 Firefox 浏览器插件（Web Exten
 ## 计划中
 - 多语言支持；
 
-## 如何安装
+## 安装与更新
 
-- [从 Chrome 应用商店安装](install-from-chrome-webstore)
-- [从 Firefox Add-ons 安装](install-from-amo)
-- [从压缩包安装](install-from-zip)
+- [从 Chrome 应用商店安装与更新](install-from-chrome-webstore)
+- [从 Firefox Add-ons 安装与更新](install-from-amo)
+- [从压缩包安装与更新](install-from-zip)
 
 ## 使用之前
 

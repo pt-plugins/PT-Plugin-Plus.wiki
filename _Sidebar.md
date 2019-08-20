@@ -20,6 +20,7 @@
 - [配置下载目录](config-download-path)
 - [搜索入口定义](search-entry-definition)
 - [搜索方案定义](search-solution-definition)
+- [自定义插件](config-custom-plugin)
 
 ## 其他
 - [已支持的站点列表](supported-sites)

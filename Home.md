@@ -17,6 +17,7 @@ PT 助手 Plus，是一款 Google Chrome 和 Firefox 浏览器插件（Web Exten
   - Deluge
   - qBittorrent `v4.1+`
   - ruTorrent
+  - Flood
 - 比 RSS 更灵活的下载方式：
   - 针对不同的站点发送到不同的下载服务器；
   - 针对不同的站点、下载服务器设置不同的保存路径；
@@ -31,9 +32,7 @@ PT 助手 Plus，是一款 Google Chrome 和 Firefox 浏览器插件（Web Exten
 - 保存下载历史记录（默认关闭）；
 - `豆瓣` 电影页面、[Top250](https://movie.douban.com/top250)、[选电影](https://movie.douban.com/explore) 一键搜索 PT 种子支持；
 - `IMDb` 电影页面、[Top250](https://www.imdb.com/chart/top?ref_=nv_mv_250) 一键搜索 PT 种子支持；
-
-## 计划中
-- 多语言支持；
+- 多语言支持；（[如何参与翻译？](https://github.com/ronggang/PT-Plugin-Plus/blob/master/resource/i18n/README.md)）
 
 ## 安装与更新
 

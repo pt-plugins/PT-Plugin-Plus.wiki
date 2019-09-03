@@ -31,6 +31,7 @@
 |                | HDArea        |    √     |    √     |    √     |    √     | lzl20110          |
 |                | HDChina       |    √     |    √     |    √     |    √     |                   |
 |                | HDCity        |    √     |    √     |    √     |    √     | waldens           |
+|                | HDD           |    √     |    √     |    √     |    √     |                   |
 |                | HDHome        |    √     |    √     |    √     |    √     |                   |
 |                | HDSky         |    √     |    √     |    √     |    √     |                   |
 |                | hdstreet      |    √     |    √     |    √     |    √     | wyl219            |
@@ -48,6 +49,7 @@
 |                | TLFBits       |    √     |    √     |    √     |    √     | waldens           |
 |                | 百川PT        |    √     |    √     |    √     |    √     | tongyifan         |
 |                | HD4FANS       |    √     |    √     |    √     |    √     | lilungpo          |
+|                | 伊甸园        |    √     |    √     |    √     |    √     |                   |
 |                | HDU           |    √     |    √     |    √     |    √     |                   |
 |                | PT99          |    √     |    √     |    √     |    √     |                   |
 |                | keepfrds      |    √     |    √     |    √     |    √     |                   |
@@ -73,10 +75,12 @@
 |                | HD4Free       |    √     |    √     |    √     |    √     | bimzcy            |
 | 其他架构       | AnimeTorrents |    √     |    √     |    ◐     |    √     |                   |
 |                | CCFBits       |    √     |          |    ◐     |    √     | Rhilip            |
+|                | FileList      |    √     |    √     |    √     |    √     |                   |
 |                | HD-Torrents   |    √     |    √     |    ◐     |    √     |                   |
 |                | HDB           |    √     |    √     |    √     |    √     |                   |
 |                | HDRoute       |    √     |    √     |    √     |    √     |                   |
 |                | TTG           |    √     |    √     |    √     |    √     |                   |
+|                | Cinematik     |    √     |    √     |    √     |    √     | DXV5              |
 
 ------------------
 > √ 表示已支持

@@ -6,8 +6,8 @@
 
 ## 使用之前
 
-- [基本设置](config-base)
-- [设置站点](config-site)
+- [常规设置](config-base)
+- [站点设置](config-site)
 - [下载服务器设置](config-download-client)
 
 ## 开始使用

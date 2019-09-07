@@ -42,8 +42,8 @@ PT 助手 Plus，是一款 Google Chrome 和 Firefox 浏览器插件（Web Exten
 
 ## 使用之前
 
-- [基本设置](config-base)
-- [设置站点](config-site)
+- [常规设置](config-base)
+- [站点设置](config-site)
 - [下载服务器设置](config-download-client)
 
 ## 开始使用

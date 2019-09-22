@@ -9,6 +9,7 @@
 - [常规设置](config-base)
 - [站点设置](config-site)
 - [下载服务器设置](config-download-client)
+- [站点页面功能说明](how-to-use-on-site-pages)
 
 ## 开始使用
 
@@ -22,6 +23,7 @@
 - [搜索方案定义](search-solution-definition)
 - [自定义插件](config-custom-plugin)
 - [备份服务器](config-backup-server)
+- [我的收藏](my-collection)
 
 ## 其他
 - [已支持的站点列表](supported-sites)

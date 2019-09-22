@@ -45,6 +45,7 @@ PT 助手 Plus，是一款 Google Chrome 和 Firefox 浏览器插件（Web Exten
 - [常规设置](config-base)
 - [站点设置](config-site)
 - [下载服务器设置](config-download-client)
+- [站点页面功能说明](how-to-use-on-site-pages)
 
 ## 开始使用
 
@@ -57,7 +58,8 @@ PT 助手 Plus，是一款 Google Chrome 和 Firefox 浏览器插件（Web Exten
 - [搜索入口定义](search-entry-definition)
 - [搜索方案定义](search-solution-definition)
 - [自定义插件](config-custom-plugin)
-- [备份服务器](config-backup-server)
+- [备份服务器](config-backup-server) (`v1.2.0+`)
+- [我的收藏](my-collection) (`v1.3.0+`)
 
 ## 常见问题
 - [常见问题](frequently-asked-questions)

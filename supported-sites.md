@@ -3,6 +3,7 @@
 | 架构           | 站点          | 简单搜索 | IMDb搜索 | 个人信息 | 一键发送 | 协作者            |
 | -------------- | ------------- | :------: | :------: | :------: | :------: | ----------------- |
 | AvistaZ        | AvistaZ       |    √     |          |    ◐     |    √     |                   |
+|                | CinemaZ       |    √     |    √     |    √     |    √     | tranhoangcore     |
 |                | ExoticaZ      |    √     |          |    ◐     |    √     |                   |
 |                | PrivateHD     |    √     |          |    ◐     |    √     | bimzcy            |
 | Discuz         | SkyeySnow     |    √     |          |    ◐     |    √     |                   |
@@ -11,19 +12,18 @@
 |                | GFXPeers      |    √     |          |    ◐     |    √     | bimzcy            |
 |                | JPopsuki      |    √     |          |    ◐     |    √     |                   |
 |                | LzTr          |    √     |          |    ◐     |    √     | ylxb2016          |
+|                | Nebulance     |    √     |    √     |    √     |    √     | luckiestone       |
 |                | Oppaitime     |    √     |          |    ◐     |    √     | bimzcy            |
 |                | OPS           |    √     |          |    ◐     |    √     | ylxb2016          |
 |                | PTP           |    √     |    √     |    √     |    √     | lengmianxia       |
-|                | CGPeers       |    √     |          |    ◐     |    √     | bimzcy            |
 | GazelleJSONAPI | AlphaRatio    |    √     |          |    ◐     |    √     | enigamz           |
 |                | DIC           |    √     |          |    √     |    √     | ylxb2016, enigmaz |
 |                | RED           |    √     |          |    ◐     |    √     | ylxb2016, enigamz |
 |                | UHDBits       |    √     |    √     |    √     |    √     | bimzcy, enigamz   |
+|                | CGPeers       |    √     |          |    ◐     |    √     | bimzcy            |
 | IPTorrents     | IPTorrents    |    √     |    √     |    ◐     |    √     |                   |
 |                | TorrentsTD    |    √     |    √     |    ◐     |    √     |                   |
 | meanTorrent    | HDPOST        |    √     |          |    ◐     |    √     |                   |
-|                | MINE.pt       |    √     |    √     |    ◐     |    √     |                   |
-|                | PTDream+      |    √     |          |    √     |    √     | DXV5              |
 | NexusPHP       | BYRBT         |    √     |    √     |    √     |    √     | Rhilip            |
 |                | CHDBits       |    √     |    √     |    √     |    √     |                   |
 |                | DiscFan       |    √     |          |    √     |    √     |                   |
@@ -31,7 +31,6 @@
 |                | HDArea        |    √     |    √     |    √     |    √     | lzl20110          |
 |                | HDChina       |    √     |    √     |    √     |    √     |                   |
 |                | HDCity        |    √     |    √     |    √     |    √     | waldens           |
-|                | HDD           |    √     |    √     |    √     |    √     |                   |
 |                | HDHome        |    √     |    √     |    √     |    √     |                   |
 |                | HDSky         |    √     |    √     |    √     |    √     |                   |
 |                | hdstreet      |    √     |    √     |    √     |    √     | wyl219            |
@@ -64,9 +63,9 @@
 |                | 北洋园        |    √     |    √     |    √     |    √     | tongyifan         |
 |                | U2            |    √     |    √     |    √     |    √     |                   |
 |                | 珞樱-WHUPT    |    √     |    √     |    √     |    √     | Rhilip            |
+|                | 备胎          |    √     |    √     |    √     |    √     | wyx1818           |
 |                | 圣城家园PT    |    √     |    √     |    √     |    √     | DXV5              |
 |                | CZ-PODZONE    |    √     |    √     |    √     |    √     | alen84204         |
-|                | PTDream       |    √     |    √     |    √     |    √     | iceyuamao0510     |
 |                | 影客          |    √     |          |    √     |    √     |                   |
 | UNIT3D         | AsianCinema   |    √     |    √     |    √     |    √     |                   |
 |                | BeyondHD      |    √     |    √     |    √     |    √     | lengmianxia       |
@@ -81,6 +80,7 @@
 |                | HDRoute       |    √     |    √     |    √     |    √     |                   |
 |                | TTG           |    √     |    √     |    √     |    √     |                   |
 |                | Cinematik     |    √     |    √     |    √     |    √     | DXV5              |
+|                | TorrentLeech  |    √     |    √     |    √     |    √     |                   |
 
 ------------------
 > √ 表示已支持

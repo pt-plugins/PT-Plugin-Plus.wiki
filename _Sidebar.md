@@ -24,6 +24,7 @@
 - [自定义插件](config-custom-plugin)
 - [备份服务器](config-backup-server)
 - [我的收藏](my-collection)
+- [辅种任务](keep-upload-task)
 
 ## 其他
 - [已支持的站点列表](supported-sites)

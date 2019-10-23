@@ -25,6 +25,7 @@
 - [备份服务器](config-backup-server)
 - [我的收藏](my-collection)
 - [辅种任务](keep-upload-task)
+- [搜索结果快照](search-result-snapshot)
 
 ## 其他
 - [已支持的站点列表](supported-sites)

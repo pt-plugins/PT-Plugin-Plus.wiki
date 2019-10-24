@@ -26,6 +26,7 @@
 - [我的收藏](my-collection)
 - [辅种任务](keep-upload-task)
 - [搜索结果快照](search-result-snapshot)
+- [配合 Reseed 使用](used-with-reseed)
 
 ## 其他
 - [已支持的站点列表](supported-sites)

@@ -33,6 +33,8 @@ PT 助手 Plus，是一款 Google Chrome 和 Firefox 浏览器插件（Web Exten
 - `豆瓣` 电影页面、[Top250](https://movie.douban.com/top250)、[选电影](https://movie.douban.com/explore) 一键搜索 PT 种子支持；
 - `IMDb` 电影页面、[Top250](https://www.imdb.com/chart/top?ref_=nv_mv_250) 一键搜索 PT 种子支持；
 - 多语言支持；（[如何参与翻译？](https://github.com/ronggang/PT-Plugin-Plus/blob/master/resource/i18n/README.md)）
+- 多站辅种支持；
+- 跨站收藏支持；
 
 ## 安装与更新
 

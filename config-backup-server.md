@@ -45,9 +45,23 @@
 - `启用 Digest 认证`：
   - 如果你的服务器支持 `Digest 认证` 请启用它；[这是什么？](https://en.wikipedia.org/wiki/Digest_access_authentication)
 
-- 群晖用户说明：
+### 已测试过的 `WebDAV` 服务器
+- 群晖
+- QNAP
+- 坚果云
+- [Yandex.ru](https://disk.yandex.ru/)
+- [jsDAV](https://github.com/mikedeboer/jsDAV)
+- [webdav-server](https://github.com/OpenMarshal/npm-WebDAV-Server)
+
+### 其他说明
+- 群晖：
   - 在套件中心中安装并启用 `WebDAV Server`；
+    - `5.x` 版本请在 `控制面板 -> 文件服务 -> WebDAV` 中启用；
   - 添加一个用户，并赋于 `WebDAV Server` 的使用权限；
   - 如果使用 `https` 地址，请确保证书有效，否则无法正常链接服务器；
   - 如果没有为当前用户指定特别的目录，请在服务器地址后面加入 `/home` 路径（如：`http://192.168.1.1:5005/home`），即用户家目录，这个目录默认是有写入权限；当备份时将会把文件上传到该目录下；
   - 如果 `home` 目录中有其他文件，为了不和其他文件混淆，可新建子目录，专门用于备份，如：`PT-Plugin-Plus` ，再将服务器地址改为： `http://192.168.1.1:5005/home/PT-Plugin-Plus` 即可；
+
+- `ownCloud` 和 `Nextcloud`
+  - 因本身系统限制，浏览器端不能很好的支持这两种服务器；
+  - 如需使用，请开启和 `CORS` 相关的参数，方法请自行搜索；

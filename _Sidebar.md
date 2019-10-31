@@ -10,7 +10,7 @@
 - [站点设置](config-site)
 - [下载服务器设置](config-download-client)
 - [站点页面功能说明](how-to-use-on-site-pages)
-  - 如助手工具栏、右键搜索等
+  - 工具栏、右键搜索等
 
 ## 开始使用
 

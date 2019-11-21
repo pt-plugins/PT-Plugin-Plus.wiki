@@ -27,7 +27,7 @@
 | name   | string | 站点名称；例：`MySite` ；                                                                       |
 | url    | string | 完整的网站地址，如果网站支持 `https` ，请优先考虑填写 `https` 的地址；例：`https://abc.com/` ； |
 | icon   | string | 网站图标地址；例：`https://abc.com/favicon.ico` ；                                              |
-| host   | string | 站点的域名；例：`abc.com` ；                                                                    |
+| host   | string | 站点的域名；例：`abc.com` ；注意，`host` 必需和站点的目录名称相同                               |
 | schema | string | 对应的网站架构，例：`NexusPHP` ；如果没有对应的 `schema`，则填写 `host` 相同内容                |
 
 ## 可选属性

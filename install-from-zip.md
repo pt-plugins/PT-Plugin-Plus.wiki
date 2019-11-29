@@ -1,4 +1,4 @@
-# 从压缩包安装与更新
+# 从 `zip` 安装与更新
 
 ## 写在安装之前
 1. 使用该方式时，浏览器每次启动时会提示“请停用以开发者模式运行的扩展程序”（如下图），需要关闭提示方可正常使用；
@@ -11,7 +11,9 @@
 1. 下载压缩包
 
    - 打开 https://github.com/ronggang/PT-Plugin-Plus/releases 
-   - 下载对应的版本的压缩包文件，如 `PT-Plugin-Plus.v1.0.5.zip`（一般为Assert栏中第一个文件，**除非你知道你在做什么，不然请不要下载 `Source Code(zip)` 或 `Source Code(tar.gz)` 栏内容**） ；
+   - 下载对应的版本的压缩包文件，如 `PT-Plugin-Plus.v1.0.5.zip`
+     - 一般为Assert栏中第一个文件，**除非你知道你在做什么，不然请不要下载 `Source Code(zip)` 或 `Source Code(tar.gz)` 栏内容**；
+
    - 将压缩包内所有文件至指定目录，如 `D:\PT-Plugin-Plus` ；
    - 请确认该目录下是以下内容：
 

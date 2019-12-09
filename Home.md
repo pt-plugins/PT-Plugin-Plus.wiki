@@ -43,6 +43,7 @@ PT 助手 Plus，是一款 Google Chrome 和 Firefox 浏览器插件（Web Exten
 - [从 Microsoft Edge Addons 安装与更新](install-from-microsoft-edge-addons)
 - [从 zip 安装与更新](install-from-zip)
 - [从 crx 安装与更新](install-from-crx)
+- [在手机上安装](install-on-mobile-phone)
 
 ## 使用之前
 

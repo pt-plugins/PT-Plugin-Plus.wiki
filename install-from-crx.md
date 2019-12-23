@@ -2,7 +2,38 @@
 
 ## 写在安装之前
 - 仅部分浏览器支持该格式安装；
-- `Google Chrome 73` 版本之后不再支持该格式安装；
+- `Google Chrome 73` 之后的版本如需安装 `crx` 包，请先添加白名单（仅适用于 `Windows` ），否则会出现 `该扩展程序未列在 Chrome 网上应用店中，并可能是在您不知情的情况下添加的。` 的提示，并且无法正常使用，如下图所示：
+
+  ![](images/chrome_2019-12-23_15-31-23.png)
+
+- 添加白名单方法如下：
+  - 以管理员身份开启一个 `cmd` 命令行窗口；
+  - 执行以下代码：
+    ```bat
+    reg add HKLM\SOFTWARE\Policies\Google\Chrome\ExtensionInstallWhitelist /v 99999 /t reg_sz /d dmmjlmbkigbgpnjfiimhlnbnmppjhpea /f 
+    ```
+  - 或将以下内容保存为 `addWhitelist.reg` 文件，然后双击导入注册表：
+    ```
+    Windows Registry Editor Version 5.00
+    
+    [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\ExtensionInstallWhitelist]
+    "99999"="dmmjlmbkigbgpnjfiimhlnbnmppjhpea"
+    ```
+
+  - 其中 
+    - `99999` 可改成任意 `数字` ；
+      - 如之前添加过其他白名单，请确认该内容不要重复！
+    - `dmmjlmbkigbgpnjfiimhlnbnmppjhpea` 为固定值，是助手打包 `crx` 所生成的值，不能更改；
+  - 执行完成后，重新启动 `Chrome` 浏览器；
+  - 此时浏览器菜单会多出一个菜单 `由贵单位管理`，如下图所示：
+
+    ![](images/2019-12-23_15-22-12.png)
+
+  - 同时在 `chrome://extensions/` 页面会多出以下文本：
+
+    ![](images/chrome_2019-12-23_15-25-45.png)
+  
+  - 此时即可按以下步骤正常安装和使用 `crx` 包，并且不再出现 `该扩展程序未列在 Chrome 网上应用店中` 之类的提示；
 
 ## 如何安装
 1. 下载 `crx` 包

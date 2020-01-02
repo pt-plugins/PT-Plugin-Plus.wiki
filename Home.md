@@ -1,6 +1,6 @@
 ## 关于
 
-PT 助手 Plus，是一款浏览器插件（Web Extensions），一个可以提升 PT 站点使用效率的工具。
+PT 助手 Plus，是一款浏览器插件（Browser Extensions），一个可以提升 PT 站点使用效率的工具。
 
 适用于各 PT 站，可使下载种子等各项操作变化更简单、快捷。配合下载服务器（如 Transmission、µTorrent 等），可一键下载指定的种子。
 

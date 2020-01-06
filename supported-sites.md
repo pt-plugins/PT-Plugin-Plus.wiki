@@ -18,18 +18,21 @@
 |                | CinemaZ       |   √   |   √   |   √   |   √   |        | tranhoangcore       |
 |                | ExoticaZ      |   √   |       |   ◐   |   √   |        |                     |
 |                | PrivateHD     |   √   |       |   ◐   |   √   |        | bimzcy              |
+| Common         | BWT           |   √   |   √   |   √   |   √   |        |                     |
+|                | XTR           |   √   |   √   |   √   |   √   |        |                     |
 | Discuz         | SkyeySnow     |   √   |       |   ◐   |   √   |   √    |                     |
 | Gazelle        | AHD           |   √   |   √   |   √   |   √   |        |                     |
 |                | BTN           |   √   |       |   √   |   √   |        | ylxb2016, enigmaz   |
+|                | GGN           |   √   |       |   √   |   √   |        | ted423              |
 |                | GFXPeers      |   √   |       |   ◐   |   √   |        | bimzcy              |
 |                | JPopsuki      |   √   |       |   √   |   √   |        |                     |
 |                | LzTr          |   √   |       |   ◐   |   √   |        | ylxb2016            |
 |                | Nebulance     |   √   |       |   √   |   √   |        | luckiestone         |
-|                | Oppaitime     |   √   |       |   ◐   |   √   |        | bimzcy              |
 |                | OPS           |   √   |       |   ◐   |   √   |        | ylxb2016            |
 |                | PTP           |   √   |   √   |   √   |   √   |        | lengmianxia         |
 | GazelleJSONAPI | AlphaRatio    |   √   |       |   ◐   |   √   |        | enigamz             |
 |                | DIC           |   √   |       |   √   |   √   |        | ylxb2016, enigmaz   |
+|                | Oppaitime     |   √   |       |   ◐   |   √   |        | bimzcy              |
 |                | RED           |   √   |       |   ◐   |   √   |        | ylxb2016, enigamz   |
 |                | UHDBits       |   √   |   √   |   √   |   √   |        | bimzcy, enigamz     |
 |                | CGPeers       |   √   |       |   ◐   |   √   |        | bimzcy              |
@@ -44,6 +47,7 @@
 |                | HDArea        |   √   |   √   |   √   |   √   |        | lzl20110            |
 |                | HDChina       |   √   |   √   |   √   |   √   |   √    |                     |
 |                | HDCity        |   √   |   √   |   √   |   √   |        | waldens             |
+|                | HD Dolby      |   √   |   √   |   √   |   √   |        | iceyuamao0510       |
 |                | HDHome        |   √   |   √   |   √   |   √   |        |                     |
 |                | HDSky         |   √   |   √   |   √   |   √   |   √    |                     |
 |                | hdstreet      |   √   |   √   |   √   |   √   |        | wyl219              |
@@ -54,7 +58,7 @@
 |                | MoeCat        |   √   |   √   |   √   |   √   |        | haig233             |
 |                | 南洋PT        |   √   |   √   |   √   |   √   |        | Rhilip              |
 |                | NicePT        |   √   |   √   |   √   |   √   |        | DXV5                |
-|                | NPUBits       |   √   |   √   |   √   |   √   |        | Rhilip              |
+|                | NPUBits       |   √   |   √   |   √   |   √   |        | Rhilip, xfl03       |
 |                | OpenCD        |   √   |       |   √   |   √   |   √    |                     |
 |                | OurBits       |   √   |   √   |   √   |   √   |   √    | Rhilip              |
 |                | BTSCHOOL      |   √   |   √   |   √   |   √   |   √    |                     |
@@ -69,6 +73,7 @@
 |                | PTMSG         |   √   |   √   |   √   |   √   |        | bjgetite            |
 |                | 麦田PT        |   √   |   √   |   √   |   √   |        | Rhilip              |
 |                | 葡萄          |   √   |   √   |   √   |   √   |        | Rhilip              |
+|                | 聆音Club      |   √   |   √   |   √   |   √   |        | Gold John King      |
 |                | 溪涧草堂PT    |   √   |   √   |   √   |   √   |        | Rhilip              |
 |                | PTer          |   √   |   √   |   √   |   √   |        |                     |
 |                | PTHome        |   √   |   √   |   √   |   √   |        | waldens             |
@@ -88,11 +93,13 @@
 |                | HD4Free       |   √   |   √   |   √   |   √   |        | bimzcy              |
 | 其他架构       | AnimeTorrents |   √   |   √   |   ◐   |   √   |        |                     |
 |                | CCFBits       |   √   |       |   ◐   |   √   |        | Rhilip              |
+|                | CinemaGeddon  |   √   |   √   |   √   |   √   |        | DXV5                |
 |                | FileList      |   √   |   √   |   √   |   √   |        |                     |
 |                | HD-Torrents   |   √   |   √   |   ◐   |   √   |   √    |                     |
 |                | HDB           |   √   |   √   |   √   |   √   |        |                     |
 |                | HDRoute       |   √   |   √   |   √   |   √   |        |                     |
 |                | KaraGarga     |   √   |   √   |   √   |   √   |        | luckiestone         |
+|                | pussytorrents |   √   |   √   |   √   |   √   |        |                     |
 |                | TTG           |   √   |   √   |   √   |   √   |   √    |                     |
 |                | Cinematik     |   √   |   √   |   √   |   √   |        | DXV5                |
 |                | TorrentLeech  |   √   |   √   |   √   |   √   |        |                     |

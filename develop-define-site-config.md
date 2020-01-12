@@ -1,12 +1,12 @@
 # 站点 `config.json` 文件描述
 
-- [站点 config.json 文件描述](#站点-configjson-文件描述)
-  - [前言](#前言)
-  - [必选属性](#必选属性)
-  - [可选属性](#可选属性)
+- [站点 config.json 文件描述](#%e7%ab%99%e7%82%b9-configjson-%e6%96%87%e4%bb%b6%e6%8f%8f%e8%bf%b0)
+  - [前言](#%e5%89%8d%e8%a8%80)
+  - [必选属性](#%e5%bf%85%e9%80%89%e5%b1%9e%e6%80%a7)
+  - [可选属性](#%e5%8f%af%e9%80%89%e5%b1%9e%e6%80%a7)
     - [plugins](#plugins)
     - [searchEntryConfig](#searchentryconfig)
-    - [searchEntryConfig.fieldSelector 特定字段说明](#searchentryconfigfieldselector-特定字段说明)
+    - [searchEntryConfig.fieldSelector 特定字段说明](#searchentryconfigfieldselector-%e7%89%b9%e5%ae%9a%e5%ad%97%e6%ae%b5%e8%af%b4%e6%98%8e)
     - [searchEntry](#searchentry)
     - [torrentTagSelectors](#torrenttagselectors)
     - [categories](#categories)
@@ -14,7 +14,7 @@
     - [selectors.item](#selectorsitem)
     - [selectors.item.fields](#selectorsitemfields)
     - [searchEntryConfig.area](#searchentryconfigarea)
-  - [config.json 文件示例](#configjson-文件示例)
+  - [config.json 文件示例](#configjson-%e6%96%87%e4%bb%b6%e7%a4%ba%e4%be%8b)
 
 
 ## 前言
@@ -42,7 +42,7 @@
 | searchEntry         |     array     | 具体搜索入口，可定义多个如果不指定则以网站架构定义的为准，具体格式见 [searchEntry](#searchEntry)；                                         |
 | torrentTagSelectors |     array     | 种子标签选择器列表；具体格式见 [torrentTagSelectors](#torrentTagSelectors)；                                                               |
 | categories          |     array     | 站点对应搜索入口的种子分类信息定义列表；具体格式见 [categories](#categories)；                                                             |
-| selectors           |     array     | 获取用户站点数据、指定页面数据的选择器列表；<br/>具体格式见后续表格；                                                                      |
+| selectors           |     array     | 获取用户站点数据、指定页面数据的选择器列表；<br/>具体格式见 [selectors](#selectors)；                                                      |
 | collaborator        | string\|array | 当前站点适配参与人员名称列表，请附上您的大名；                                                                                             |
 
 
@@ -63,28 +63,28 @@
 
 ### `searchEntryConfig`
 
-| 属性              |  类型  | 必选 | 说明                                                         |
-| ----------------- | :----: | :--: | ------------------------------------------------------------ |
-| page              | string |  是  | 搜索的入口页面，如：`/torrents.php`                          |
-| queryString       | string |  是  | 追加到搜索页面的`查询字符串` ，如：`search=$key$`<br>可用关键字：<br>`$key$` : 搜索的关键字 |
-| resultType        | string |  是  | 搜索页面返回的类型，可用类型为：`html` ，`json`              |
-| parseScriptFile   | string |  是  | 用于解析原始结果的脚本文件地址，如：`/schemas/NexusPHP/getSearchResult.js` |
-| resultSelector    | string |      | 当 `resultType` 类型为 `html` 时，表示定位种子列表的 `jQuery` 查询表达式；<br>当 `resultType` 类型为 `json` 时，可省略； |
-| area              | array  |      | 搜索区域定义，可在此定义一些自动匹配的规则，当搜索特定关键字时，使用指定的规则，具体格式见 [searchEntryConfig.area](#searchEntryConfigarea) ; |
-| headers           | object |      | 发送搜索请求时需要特别指定的 `http` 请求头，以 `key: value` 格式定义，如：`{"x-requested-with": "XMLHttpRequest"}` |
-| fieldSelector     | object |      | 用于定义解析搜索结果的字段，以 `key: value` 格式定义；<br/>特定字段参考：[searchEntryConfig.fieldSelector 特定字段说明](#searchentryconfigfieldselector-特定字段说明)<br/>格式定义参考：[selectors.item.fields](#selectorsitemfields) ； |
-| dataRowSelector   | string |      | **1.4.5 +**<br/>数据行选择器，默认为 `> tbody > tr`          |
-| firstDataRowIndex | number |      | **1.4.5 +**<br/>指定数据表格中第一行数据索引，默认为 `1`     |
-| fieldIndex        | object |      | **1.4.5 +**<br/>数据字段在表格中的列索引，默认都为 `-1` ，表示字段不可用。<br/>允许的字段列表：title, time, size, seeders, leechers, completed, comments, author, category, url, link, progress, status ；<br/>例：<br/>{"title": 1, "url": 1} |
-| loggedRegex       | string |      | **1.4.5 +**<br/>用于验证是否已登录的正则表达式               |
+| 属性              |  类型  | 必选  | 说明                                                                                                                                                                                                                                           |
+| ----------------- | :----: | :---: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| page              | string |  是   | 搜索的入口页面，如：`/torrents.php`                                                                                                                                                                                                            |
+| queryString       | string |  是   | 追加到搜索页面的`查询字符串` ，如：`search=$key$`<br>可用关键字：<br>`$key$` : 搜索的关键字                                                                                                                                                    |
+| resultType        | string |  是   | 搜索页面返回的类型，可用类型为：`html` ，`json`                                                                                                                                                                                                |
+| parseScriptFile   | string |  是   | 用于解析原始结果的脚本文件地址，如：`/schemas/NexusPHP/getSearchResult.js`                                                                                                                                                                     |
+| resultSelector    | string |       | 当 `resultType` 类型为 `html` 时，表示定位种子列表的 `jQuery` 查询表达式；<br>当 `resultType` 类型为 `json` 时，可省略；                                                                                                                       |
+| area              | array  |       | 搜索区域定义，可在此定义一些自动匹配的规则，当搜索特定关键字时，使用指定的规则，具体格式见 [searchEntryConfig.area](#searchEntryConfigarea) ;                                                                                                  |
+| headers           | object |       | 发送搜索请求时需要特别指定的 `http` 请求头，以 `key: value` 格式定义，如：`{"x-requested-with": "XMLHttpRequest"}`                                                                                                                             |
+| fieldSelector     | object |       | 用于定义解析搜索结果的字段，以 `key: value` 格式定义；<br/>特定字段参考：[searchEntryConfig.fieldSelector 特定字段说明](#searchentryconfigfieldselector-特定字段说明)<br/>格式定义参考：[selectors.item.fields](#selectorsitemfields) ；       |
+| dataRowSelector   | string |       | **1.4.5 +**<br/>数据行选择器，默认为 `> tbody > tr`                                                                                                                                                                                            |
+| firstDataRowIndex | number |       | **1.4.5 +**<br/>指定数据表格中第一行数据索引，默认为 `1`                                                                                                                                                                                       |
+| fieldIndex        | object |       | **1.4.5 +**<br/>数据字段在表格中的列索引，默认都为 `-1` ，表示字段不可用。<br/>允许的字段列表：title, time, size, seeders, leechers, completed, comments, author, category, url, link, progress, status ；<br/>例：<br/>{"title": 1, "url": 1} |
+| loggedRegex       | string |       | **1.4.5 +**<br/>用于验证是否已登录的正则表达式                                                                                                                                                                                                 |
 
 
 
 ### `searchEntryConfig.fieldSelector` 特定字段说明
 
-| 字段名称 |  类型  | 说明                                                         |
-| -------- | :----: | ------------------------------------------------------------ |
-| progress | number | 种子当前进度，可用范围 `0-100` ，如果不指定表示不支持进度；  |
+| 字段名称 |  类型  | 说明                                                                                                                                                     |
+| -------- | :----: | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| progress | number | 种子当前进度，可用范围 `0-100` ，如果不指定表示不支持进度；                                                                                              |
 | status   | number | 种子当前状态，和 `progress` 属性配合使用，可用状态值如下：<br/>1: 正在下载<br/>2: 正在做种<br/>3: 未活动（曾经下载过，但未完成）<br/>255: 已完成，未做种 |
 
 
@@ -119,6 +119,9 @@
 
 
 ### `selectors`
+选择器可用于：
+- 站点数据获取；
+- 指定页面特殊字段内容获取；
 
 | 属性                |  类型  | 必选  | 说明                                                                                                                                    |
 | ------------------- | :----: | :---: | --------------------------------------------------------------------------------------------------------------------------------------- |
@@ -126,14 +129,15 @@
 | userExtendInfo      | object |       | 用户扩展信息表达式定义，如上传量、下载量等；                                                                                            |
 | userSeedingTorrents | object |       | 正在上传的种子信息，如做种数量等；                                                                                                      |
 | `<page_name>`       | object |       | 指定页面需要获取的表达式定义；<br/>如：`/details.php`  表示助手工具栏获取 `/details.php` 页面内容时，可使用该配置来获取指定字段的信息； |
+| common              | object |       | 当 `<page_name>` 未定义或不能匹配时，会尝试从 `common` 选择器中获取信息；                                                               |
 
-> 由于可能需要从不同页面获取数据，所以单独定义不同的 `selector` ；如果可以在同一页面获取，所有字段可以在定义在 `userBaseInfo` 下即可；
+> 由于可能需要从不同页面获取数据，所以单独定义不同的 `selector` ；如果可以在同一页面获取，所有字段定义在 `userBaseInfo` 下即可；
 
 ### `selectors.item`
 
 | 属性          |  类型   | 必选  | 说明                                                                                                                                                                                                                                                                                                                                    |
 | ------------- | :-----: | :---: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| page          | string  |  是   | 获取指定信息的页面文件地址，如：`user.php`                                                                                                                                                                                                                                                                                              |
+| page          | string  |       | 获取指定信息的页面文件地址，如：`user.php` ；<br/>**用于获取站点数据时，该内容必需指定**                                                                                                                                                                                                                                                |
 | dataType      | string  |       | 返回的数据类型，可用值：`html`，`json`  ；默认为 `html`                                                                                                                                                                                                                                                                                 |
 | fields        | object  |  是   | 当前规则需要获取的数据字段列表；以 `key: value` 格式定义，如：`{"name": {"selector": ["a[href*='userdetails.php']:first"]}}` ；<br>格式定义参考：[selectors.item.fields](#selectorsitemfields) ；<br>可用字段参考：[common.ts](https://github.com/ronggang/PT-Plugin-Plus/blob/master/src/interface/common.ts) 的 `UserInfo` 接口定义； |
 | prerequisites | string  |       | 执行该规则的前提条件（条件表达式），合法的 `js` 语句；<br>可用关键字：<br>`user`  ：表示已获取的用户信息对象；<br>例：`"!user.id"`                                                                                                                                                                                                      |

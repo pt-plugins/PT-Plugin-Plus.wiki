@@ -35,6 +35,8 @@
 
 - 站点架构
   - 是指当前网站是用什么样程序搭建的，如果你不清楚，可以尝试选择 `NexusPHP` ，这适用于国内大部分 PT 站；
+  - 你可以从以下列表中搜索是否有对应站点架构信息：
+     - https://hdvinnie.github.io/Private-Trackers-Spreadsheet/
   
 - 密钥（passkey）
   - 密钥是每个站点给用户生成，可以表示当前用户身份的一串字符，类似于密码；

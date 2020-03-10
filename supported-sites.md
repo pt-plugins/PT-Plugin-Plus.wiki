@@ -18,21 +18,22 @@
 |                | CinemaZ       |   √   |   √   |   √   |   √   |        | tranhoangcore       |
 |                | ExoticaZ      |   √   |       |   √   |   √   |        |                     |
 |                | PrivateHD     |   √   |       |   ◐   |   √   |        | bimzcy              |
-| Common         | BWT           |   √   |   √   |   √   |   √   |        |                     |
+| Common         | Bibliotik     |   √   |       |   √   |   √   |        |                     |
+|                | BWT           |   √   |   √   |   √   |   √   |        |                     |
 |                | XTR           |   √   |   √   |   √   |   √   |        |                     |
 | Discuz         | SkyeySnow     |   √   |       |   ◐   |   √   |   √    |                     |
 | Gazelle        | AHD           |   √   |   √   |   √   |   √   |        |                     |
 |                | BTN           |   √   |       |   √   |   √   |        | ylxb2016, enigmaz   |
-|                | GGN           |   √   |       |   √   |   √   |        | ted423              |
+|                | GGN           |   √   |       |   √   |   √   |   √    | ted423              |
 |                | GFXPeers      |   √   |       |   ◐   |   √   |        | bimzcy              |
 |                | JPopsuki      |   √   |       |   √   |   √   |        |                     |
 |                | LzTr          |   √   |       |   ◐   |   √   |        | ylxb2016            |
 |                | Nebulance     |   √   |       |   √   |   √   |        | luckiestone         |
-|                | OPS           |   √   |       |   ◐   |   √   |        | ylxb2016            |
 |                | PTP           |   √   |   √   |   √   |   √   |        | lengmianxia         |
 | GazelleJSONAPI | AlphaRatio    |   √   |       |   ◐   |   √   |        | enigamz             |
 |                | DIC           |   √   |       |   √   |   √   |        | ylxb2016, enigmaz   |
 |                | Oppaitime     |   √   |       |   ◐   |   √   |        | bimzcy              |
+|                | OPS           |   √   |       |   ◐   |   √   |        | ylxb2016, enigmaz   |
 |                | RED           |   √   |       |   ◐   |   √   |        | ylxb2016, enigamz   |
 |                | UHDBits       |   √   |   √   |   √   |   √   |        | bimzcy, enigamz     |
 |                | CGPeers       |   √   |       |   ◐   |   √   |        | bimzcy              |
@@ -40,10 +41,9 @@
 | IPTorrents     | IPTorrents    |   √   |   √   |   ◐   |   √   |        |                     |
 |                | TorrentsTD    |   √   |   √   |   ◐   |   √   |        |                     |
 | NexusPHP       | BYRBT         |   √   |   √   |   √   |   √   |        | Rhilip              |
-|                | CHDBits       |   √   |   √   |   √   |   √   |        |                     |
+|                | CHDBits       |   √   |   √   |   √   |   √   |   √    |                     |
 |                | DiscFan       |   √   |       |   √   |   √   |        |                     |
 |                | TorrentCCF    |   √   |   √   |   √   |   √   |        | Rhilip              |
-|                | HDArea        |   √   |   √   |   √   |   √   |        | lzl20110            |
 |                | HDChina       |   √   |   √   |   √   |   √   |   √    |                     |
 |                | HDCity        |   √   |   √   |   √   |   √   |        | waldens             |
 |                | HD Dolby      |   √   |   √   |   √   |   √   |        | iceyuamao0510       |
@@ -51,9 +51,11 @@
 |                | HDSky         |   √   |   √   |   √   |   √   |   √    |                     |
 |                | hdstreet      |   √   |   √   |   √   |   √   |   √    | wyl219              |
 |                | HDTime        |   √   |   √   |   √   |   √   |        |                     |
+|                | HDZone        |   √   |   √   |   √   |   √   |   √    | ian                 |
 |                | 清影PT        |   √   |   √   |   √   |   √   |        | bentleyxia          |
 |                | 蝴蝶-HUDBT    |   √   |   √   |   √   |   √   |        | Rhilip              |
 |                | JoyHD         |   √   |   √   |   √   |   √   |        | ylxb2016            |
+|                | LeagueHD      |   √   |   √   |   √   |   √   |   √    | enigmaz             |
 |                | MoeCat        |   √   |   √   |   √   |   √   |   √    | haig233             |
 |                | 南洋PT        |   √   |   √   |   √   |   √   |   √    | Rhilip              |
 |                | NicePT        |   √   |   √   |   √   |   √   |        | DXV5                |
@@ -64,7 +66,7 @@
 |                | TLFBits       |   √   |   √   |   √   |   √   |        | waldens             |
 |                | 百川PT        |   √   |   √   |   √   |   √   |        | tongyifan           |
 |                | HD4FANS       |   √   |   √   |   √   |   √   |        | lilungpo            |
-|                | 伊甸园        |   √   |   √   |   √   |   √   |        |                     |
+|                | 伊甸园        |   √   |   √   |   √   |   √   |   √    |                     |
 |                | HDU           |   √   |   √   |   √   |   √   |   √    |                     |
 |                | PT99          |   √   |   √   |   √   |   √   |        |                     |
 |                | keepfrds      |   √   |   √   |   √   |   √   |   √    |                     |
@@ -81,25 +83,28 @@
 |                | 北洋园        |   √   |   √   |   √   |   √   |   √    | tongyifan           |
 |                | U2            |   √   |   √   |   √   |   √   |   √    |                     |
 |                | 备胎          |   √   |   √   |   √   |   √   |        | wyx1818             |
+|                | HDArea        |   √   |   √   |   √   |   √   |   √    | lzl20110            |
 |                | 影客          |   √   |       |   √   |   √   |   √    |                     |
-| UNIT3D         | AsianCinema   |   √   |   √   |   √   |   √   |        |                     |
-|                | BeyondHD      |   √   |   √   |   √   |   √   |        | lengmianxia         |
+| UNIT3D         | AsianCinema   |   √   |   √   |   √   |   √   |   √    |                     |
+|                | BeyondHD      |   √   |   √   |   √   |   √   |   √    | lengmianxia         |
 |                | Bluetopia     |   √   |   √   |   √   |   √   |        | bimzcy, lengmianxia |
-|                | DXDHD         |   √   |   √   |   √   |   √   |        |                     |
+|                | DXDHD         |   √   |   √   |   √   |   √   |   √    |                     |
 |                | HD4Free       |   √   |   √   |   √   |   √   |        | bimzcy              |
 | meanTorrent    | HDPOST        |   √   |       |   ◐   |   √   |        |                     |
 | 其他架构       | AnimeTorrents |   √   |       |   √   |   √   |        |                     |
 |                | CCFBits       |   √   |       |   ◐   |   √   |        | Rhilip              |
 |                | CinemaGeddon  |   √   |   √   |   √   |   √   |        | DXV5                |
 |                | FileList      |   √   |   √   |   √   |   √   |        |                     |
-|                | HD-Torrents   |   √   |   √   |   ◐   |   √   |   √    |                     |
+|                | HD-Torrents   |   √   |   √   |   √   |   √   |   √    |                     |
 |                | HDB           |   √   |   √   |   √   |   √   |        |                     |
 |                | HDRoute       |   √   |   √   |   √   |   √   |        |                     |
 |                | KaraGarga     |   √   |   √   |   √   |   √   |        | luckiestone         |
+|                | Pornbits      |   √   |       |   √   |   √   |        | ian                 |
 |                | pussytorrents |   √   |   √   |   √   |   √   |        |                     |
 |                | TTG           |   √   |   √   |   √   |   √   |   √    |                     |
 |                | Cinematik     |   √   |   √   |   √   |   √   |        | DXV5                |
 |                | TorrentLeech  |   √   |   √   |   √   |   √   |        |                     |
+|                | TorrentSeeds  |   √   |       |   √   |   √   |        | ian                 |
 
 ------------------
 > √ 表示已支持

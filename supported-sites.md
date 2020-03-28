@@ -18,7 +18,8 @@
 |                | CinemaZ       |   √   |   √   |   √   |   √   |        | tranhoangcore       |
 |                | ExoticaZ      |   √   |       |   √   |   √   |        |                     |
 |                | PrivateHD     |   √   |       |   ◐   |   √   |        | bimzcy              |
-| Common         | Bibliotik     |   √   |       |   √   |   √   |        |                     |
+| Common         | Aidoru!Online |   √   |   √   |   √   |   √   |   √    |                     |
+|                | Bibliotik     |   √   |       |   √   |   √   |        |                     |
 |                | BWT           |   √   |   √   |   √   |   √   |        |                     |
 |                | XTR           |   √   |   √   |   √   |   √   |        |                     |
 | Discuz         | SkyeySnow     |   √   |       |   ◐   |   √   |   √    |                     |
@@ -40,7 +41,9 @@
 |                | MTV           |   √   |       |   √   |   √   |        | luckiestone         |
 | IPTorrents     | IPTorrents    |   √   |   √   |   ◐   |   √   |        |                     |
 |                | TorrentsTD    |   √   |   √   |   ◐   |   √   |        |                     |
-| NexusPHP       | BYRBT         |   √   |   √   |   √   |   √   |        | Rhilip              |
+| NexusPHP       | 52PT          |   √   |   √   |   √   |   √   |        | StarGazerQQD        |
+|                | 爱薇网        |   √   |   √   |   √   |   √   |        | xiazhou8            |
+|                | BYRBT         |   √   |   √   |   √   |   √   |        | Rhilip              |
 |                | CHDBits       |   √   |   √   |   √   |   √   |   √    |                     |
 |                | DiscFan       |   √   |       |   √   |   √   |        |                     |
 |                | TorrentCCF    |   √   |   √   |   √   |   √   |        | Rhilip              |
@@ -64,7 +67,6 @@
 |                | OurBits       |   √   |   √   |   √   |   √   |   √    | Rhilip              |
 |                | BTSCHOOL      |   √   |   √   |   √   |   √   |   √    |                     |
 |                | TLFBits       |   √   |   √   |   √   |   √   |        | waldens             |
-|                | 百川PT        |   √   |   √   |   √   |   √   |        | tongyifan           |
 |                | HD4FANS       |   √   |   √   |   √   |   √   |        | lilungpo            |
 |                | 伊甸园        |   √   |   √   |   √   |   √   |   √    |                     |
 |                | HDU           |   √   |   √   |   √   |   √   |   √    |                     |
@@ -84,6 +86,7 @@
 |                | U2            |   √   |   √   |   √   |   √   |   √    |                     |
 |                | 备胎          |   √   |   √   |   √   |   √   |        | wyx1818             |
 |                | HDArea        |   √   |   √   |   √   |   √   |   √    | lzl20110            |
+|                | 百川PT        |   √   |   √   |   √   |   √   |        | tongyifan           |
 |                | 影客          |   √   |       |   √   |   √   |   √    |                     |
 | UNIT3D         | AsianCinema   |   √   |   √   |   √   |   √   |   √    |                     |
 |                | BeyondHD      |   √   |   √   |   √   |   √   |   √    | lengmianxia         |

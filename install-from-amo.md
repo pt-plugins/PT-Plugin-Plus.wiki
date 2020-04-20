@@ -1,4 +1,9 @@
 # 从 Firefox Add-ons（AMO）安装与更新
+> 2020.01 月左右，因不符合 `Mozilla` 审核政策被下架。
+> 
+> 2020-04-20 栽培者
+
+-------------
 
 ## 安装
 - 打开 [Firefox Add-ons](https://addons.mozilla.org/zh-CN/firefox/addon) 搜索 `PT Plugin`

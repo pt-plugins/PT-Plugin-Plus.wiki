@@ -9,6 +9,7 @@ PT 助手 Plus，是一款浏览器插件（Browser Extensions），一个可以
 ## 工作原理图
 
 ![PT助手工作原理图](images/schematic.png)
+> 如无法显示图片，可前往 https://www.processon.com/view/link/5ea0360b5653bb6efc642b46 进行查看。
 
 ## 已支持的浏览器
 - [Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/ekhingnlcjebipkdcgkkheigmljefepn)

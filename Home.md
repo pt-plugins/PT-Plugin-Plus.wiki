@@ -6,7 +6,9 @@ PT 助手 Plus，是一款浏览器插件（Browser Extensions），一个可以
 
 该版本是对原来的 [PT 助手](https://github.com/ronggang/PT-Plugin) 进行了重构，去掉了繁琐的配置，以获得更好的使用体验；
 
-> 注意：`1.0.0` 以下的配置不能直接用于该版本，请勿将 `1.0.0` 以下的版本配置进行导入操作。
+## 工作原理图
+
+![PT助手工作原理图](images/schematic.png)
 
 ## 已支持的浏览器
 - [Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/ekhingnlcjebipkdcgkkheigmljefepn)

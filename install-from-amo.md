@@ -14,3 +14,9 @@
 ## 更新
 - 只需要在 `Firefox` 里开启自动更新即可；
 - 新版本发布后，`Firefox` 会在合适的时机自动更新；
+
+## 补充方法
+
+来自 [issue #491](https://github.com/ronggang/PT-Plugin-Plus/issues/491)
+
+> 前往 addons.mozilla.org 注册开发者账号，进入开发者中心，提交新的附加组件，选择我自己托管，待审核通过后，下载签名过的xpi文件即可正常安装，而且可以随账号同步。

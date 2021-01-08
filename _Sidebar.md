@@ -4,6 +4,7 @@
 - [从 crx 安装与更新](install-from-crx)
 - [从 zip 安装与更新](install-from-zip)
 - [在手机上安装](install-on-mobile-phone)
+- [从 Actions 自动构建下载使用最新构造](get-from-gh-actions)
 - [~~从 Chrome 应用商店安装与更新~~](install-from-chrome-webstore)
 - [~~从 Firefox Add-ons 安装与更新~~](install-from-amo)
 

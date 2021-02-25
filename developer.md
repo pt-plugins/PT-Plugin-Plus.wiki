@@ -19,7 +19,7 @@
 ## 开发之前
 
 - 在参与开发之前，请确认已安装并会使用以下工具：
-  - [nodejs](https://nodejs.org) v10 +
+  - [nodejs](https://nodejs.org) v13 +
   - [yarn](https://yarnpkg.com) v1.15 +
   - [git](https://git-scm.com/) v2.0 +
 - 同时，您需要有一个 `github` 账号；

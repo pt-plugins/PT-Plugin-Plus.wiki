@@ -9,14 +9,21 @@
 - 添加白名单方法如下：
   - 以管理员身份开启一个 `cmd` 命令行窗口；
   - 执行以下代码：
+    # Google
     ```bat
     reg add HKLM\SOFTWARE\Policies\Google\Chrome\ExtensionInstallAllowlist /v 99999 /t reg_sz /d dmmjlmbkigbgpnjfiimhlnbnmppjhpea /f 
+    ```
+    # Edge
+    ```bat
+    reg add HKLM\SOFTWARE\Policies\Microsoft\Edge\ExtensionInstallAllowlist /v 99999 /t reg_sz /d dmmjlmbkigbgpnjfiimhlnbnmppjhpea /f 
     ```
   - 或将以下内容保存为 `addWhitelist.reg` 文件，然后双击导入注册表：
     ```
     Windows Registry Editor Version 5.00
     
     [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\ExtensionInstallAllowlist]
+    "99999"="dmmjlmbkigbgpnjfiimhlnbnmppjhpea"
+    [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Edge\ExtensionInstallAllowlist]
     "99999"="dmmjlmbkigbgpnjfiimhlnbnmppjhpea"
     ```
 

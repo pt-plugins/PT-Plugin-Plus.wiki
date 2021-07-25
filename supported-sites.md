@@ -104,8 +104,6 @@
 | UNIT3D | AsianCinema | √ | √ | √ | √ |  |  |
 |  | BeyondHD | √ | √ | √ | √ | √ | lengmianxia |
 |  | Blutopia | √ | √ | √ | √ |  | bimzcy, lengmianxia |
-|  | DXDHD | √ | √ | √ | √ |  |  |
-|  | HD4Free | √ | √ | √ | √ |  | bimzcy |
 | meanTorrent | HDPOST | √ |  | ◐ | √ |  |  |
 | 其他架构 | AnimeTorrents | √ |  | √ | √ |  |  |
 |  | CCFBits | √ |  | ◐ | √ |  | Rhilip |

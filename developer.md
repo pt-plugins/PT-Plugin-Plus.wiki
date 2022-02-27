@@ -19,7 +19,7 @@
 ## 开发之前
 
 - 在参与开发之前，请确认已安装并会使用以下工具：
-  - [nodejs](https://nodejs.org) v14 - 16.12 [17存在问题](https://github.com/ronggang/PT-Plugin-Plus/issues/918)
+  - [nodejs](https://nodejs.org) v14 - 16.X [17存在问题](https://github.com/ronggang/PT-Plugin-Plus/issues/918)
   - [yarn](https://yarnpkg.com) v1.15 +
   - [git](https://git-scm.com/) v2.0 +
 - 同时，您需要有一个 `github` 账号；

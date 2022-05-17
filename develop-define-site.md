@@ -20,6 +20,8 @@
 - 保存，然后根据 [开发指引](developer) 进行打包编译就可以看到新的站点了；
 - 以上为最简单的站点配置，这是在已知站点架构情况下，只需要简单的一个配置文件即可；
 - 如果站点不是 `NexusPHP` 架构，或需要更多的配置，请继续往下看；
+### query
+![image](https://user-images.githubusercontent.com/7042766/168737822-93d5d8e3-f5ed-4cd7-86b2-f5257ad0be7f.png)
 
 ### 搜索中的做种状态 progress 以及 status
 

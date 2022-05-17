@@ -22,6 +22,24 @@
 - 如果站点不是 `NexusPHP` 架构，或需要更多的配置，请继续往下看；
 
 ### 搜索中的做种状态 progress 以及 status
+
+**progress 不匹配的情况下要返回null,否则有progress的状态下种子会被标记为有状态**
+
+status需要的数值如下
+```
+export enum ETorrentStatus {
+  // 正在下载
+  downloading = 1,
+  // 正在做种
+  sending = 2,
+  // 已完成，未做种
+  completed = 255,
+  // 未活动（曾经下载过，但未完成）
+  inactive = 3
+}
+```
+进度用0-100数字，状态用 1,2,3,255 分别表示
+
 这两个的结果可以用filter,也可以使用`switchFilters`,不过要注意对应selector的写法
 
 例如u2中
@@ -44,26 +62,6 @@
         ]
       },
 ```
-
-
-**progress 不匹配的情况下要返回null,否则有progress的状态下种子会被标记为有状态**
-
-
-```
-export enum ETorrentStatus {
-  // 正在下载
-  downloading = 1,
-  // 正在做种
-  sending = 2,
-  // 已完成，未做种
-  completed = 255,
-  // 未活动（曾经下载过，但未完成）
-  inactive = 3
-}
-```
-进度用0-100数字，状态用 1,2,3,255 分别表示
-
-
 
 ## 站点目录结构
 

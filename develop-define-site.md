@@ -22,7 +22,7 @@
 - 如果站点不是 `NexusPHP` 架构，或需要更多的配置，请继续往下看；
 
 ### 搜索中的做种状态 progress 以及 status
-![image](https://user-images.githubusercontent.com/7042766/168718745-e1a45091-c0a3-4e61-80af-d611ceabb204.png)
+https://github.com/ronggang/PT-Plugin-Plus/blob/fe1ee0e81c7d7b3eafd71e4d706c0233d648b42b/src/interface/enum.ts#L362-L371
 
 进度用0-100数字，状态用 1,2,3,255 分别表示
 

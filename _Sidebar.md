@@ -43,3 +43,4 @@
 ## 开发人员
 - [开发指引](developer)
   - [适配新站点](develop-define-site)
+  - [站点 config.json 文件描述](develop-define-site-config)

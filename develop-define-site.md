@@ -22,6 +22,33 @@
 - 如果站点不是 `NexusPHP` 架构，或需要更多的配置，请继续往下看；
 
 ### 搜索中的做种状态 progress 以及 status
+这两个的结果可以用filter,也可以使用`switchFilters`,不过要注意对应selector的写法
+
+例如u2中
+```
+      "progress": {
+        "selector": ["td[class*='seedhlc_']", "td[class*='leechhlc_']", ""],
+        "switchFilters": [
+          ["100"],
+          ["query[0].innerHTML.split('<br>')[1]"],
+          ["null"]
+        ]
+      },
+      "status": {
+        "selector": ["td[class*='seedhlc_ever']", ".seedhlc_current", ".leechhlc_inactive", ".leechhlc_current"],
+        "switchFilters": [
+          ["255"],
+          ["2"],
+          ["3"],
+          ["1"]
+        ]
+      },
+```
+
+
+**progress 不匹配的情况下要返回null,否则有progress的状态下种子会被标记为有状态**
+
+
 ```
 export enum ETorrentStatus {
   // 正在下载
@@ -36,7 +63,7 @@ export enum ETorrentStatus {
 ```
 进度用0-100数字，状态用 1,2,3,255 分别表示
 
-**progress 不匹配的情况下要返回null,否则有progress的状态下种子会被标记为有状态**
+
 
 ## 站点目录结构
 

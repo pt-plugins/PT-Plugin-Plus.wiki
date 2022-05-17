@@ -22,8 +22,18 @@
 - 如果站点不是 `NexusPHP` 架构，或需要更多的配置，请继续往下看；
 
 ### 搜索中的做种状态 progress 以及 status
-https://github.com/ronggang/PT-Plugin-Plus/blob/fe1ee0e81c7d7b3eafd71e4d706c0233d648b42b/src/interface/enum.ts#L362-L371
-
+```
+export enum ETorrentStatus {
+  // 正在下载
+  downloading = 1,
+  // 正在做种
+  sending = 2,
+  // 已完成，未做种
+  completed = 255,
+  // 未活动（曾经下载过，但未完成）
+  inactive = 3
+}
+```
 进度用0-100数字，状态用 1,2,3,255 分别表示
 
 **progress 不匹配的情况下要返回null,否则有progress的状态下种子会被标记为有状态**

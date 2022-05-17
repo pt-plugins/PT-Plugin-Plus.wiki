@@ -45,7 +45,7 @@
 ## 如何安装
 1. 下载 `crx` 包
 
-   - 打开 https://github.com/ronggang/PT-Plugin-Plus/releases 
+   - 打开 https://github.com/ronggang/PT-Plugin-Plus/actions 
    - 下载对应的版本的 `crx` 包文件，如 `PT-Plugin-Plus.v1.4.4.crx` ；
 
 2. 安装 `crx` 包

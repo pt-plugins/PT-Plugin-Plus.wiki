@@ -23,7 +23,9 @@
 
 ### 搜索中的做种状态 progress 以及 status
 ![image](https://user-images.githubusercontent.com/7042766/168718745-e1a45091-c0a3-4e61-80af-d611ceabb204.png)
+
 进度用0-100数字，状态用 1,2,3,255 分别表示
+
 **progress 不匹配的情况下要返回null,否则有progress的状态下种子会被标记为有状态**
 
 ## 站点目录结构

@@ -74,9 +74,8 @@
 | headers           | object |       | 发送搜索请求时需要特别指定的 `http` 请求头，以 `key: value` 格式定义，如：`{"x-requested-with": "XMLHttpRequest"}`                                                                                                                             |
 | fieldSelector     | object |       | 用于定义解析搜索结果的字段，以 `key: value` 格式定义；<br/>特定字段参考：[searchEntryConfig.fieldSelector 特定字段说明](#searchentryconfigfieldselector-特定字段说明)<br/>格式定义参考：[selectors.item.fields](#selectorsitemfields) ；       |
 | dataRowSelector   | string |       | **1.4.5 +**<br/>数据行选择器，默认为 `> tbody > tr`                                                                                                                                                                                            |
-|dataSellSelector   | string |       | **1.5.2.0c04091+**<br/>数据格子选择器，默认为 `> td` 
-|
-| firstDataRowIndex | number |       | **1.4.5 +**<br/>指定数据表格中第一行数据索引，默认为 `1`                                                                                                                                                                                       |
+|dataSellSelector   | string |       | **1.5.2.0c04091+**<br/>数据格子选择器，默认为 `> td` |
+| firstDataRowIndex | number |       | **1.4.5 +**<br/>指定数据表格中第一行数据索引，默认为 `1`                                                                                                                                                            |
 | fieldIndex        | object |       | **1.4.5 +**<br/>数据字段在表格中的列索引，默认都为 `-1` ，表示字段不可用。<br/>允许的字段列表：title, time, size, seeders, leechers, completed, comments, author, category, url, link, progress, status ；<br/>例：<br/>{"title": 1, "url": 1} |
 | loggedRegex       | string |       | **1.4.5 +**<br/>用于验证是否已登录的正则表达式                                                                                                                                                                                                 |
 

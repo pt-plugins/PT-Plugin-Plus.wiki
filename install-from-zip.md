@@ -11,9 +11,7 @@
 1. 下载压缩包
 
    - 打开 https://github.com/ronggang/PT-Plugin-Plus/releases 
-   - 下载对应的版本的压缩包文件，如 `PT-Plugin-Plus.v1.0.5.zip`
-     - 一般为Assert栏中第一个文件，**除非你知道你在做什么，不然请不要下载 `Source Code(zip)` 或 `Source Code(tar.gz)` 栏内容**；
-
+   - 下载对应的版本的压缩包文件，如 `PT-Plugin-Plus.v1.0.5.zip`，一般为Assert栏中第一个文件，请注意不要下载成 Source Code;
    - 将压缩包内所有文件至指定目录，如 `D:\PT-Plugin-Plus` ；
    - 请确认该目录下是以下内容：
 

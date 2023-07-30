@@ -2,7 +2,9 @@
 
 ## 写在安装之前
 - 仅部分浏览器支持该格式安装；
-- `Google Chrome 73` 之后的版本以及 `Edge` 如需安装 `crx` 包，请先添加白名单（仅适用于 `Windows` ），否则会出现 `该扩展程序未列在 Chrome 网上应用店中，并可能是在您不知情的情况下添加的。` 的提示，并且无法正常使用，如下图所示：
+- 目前 pre-release[https://github.com/pt-plugins/PT-Plugin-Plus/releases] 支持自动更新，action自动编译的 crx 是最新的但是不会自动更新。因此目前推荐是使用 pre-release通道。
+- 目前 release 已经不会再释放新的版本。见 <https://github.com/pt-plugins/PT-Plugin-Plus/discussions/1200>
+- `Google Chrome 73` 之后的版本以及 `Edge` 如需安装 `crx` ，请先添加白名单（仅适用于 `Windows` ），否则会出现 `该扩展程序未列在 Chrome 网上应用店中，并可能是在您不知情的情况下添加的。` 的提示，并且无法正常使用，如下图所示：
 
   ![](images/chrome_2019-12-23_15-31-23.png)
 ## Win
@@ -47,7 +49,7 @@ https://github.com/ronggang/PT-Plugin-Plus/discussions/1066
 ## 如何安装
 1. 下载 `crx` 包
 
-   - 打开 https://github.com/ronggang/PT-Plugin-Plus/actions 
+   - 打开 https://github.com/pt-plugins/PT-Plugin-Plus/releases
    - 下载对应的版本的 `crx` 包文件，如 `PT-Plugin-Plus.v1.4.4.crx` ；
 
 2. 安装 `crx` 包

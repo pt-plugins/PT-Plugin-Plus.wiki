@@ -2,7 +2,7 @@
 
 ## 写在安装之前
 - 仅部分浏览器支持该格式安装；
-- 目前 pre-release[https://github.com/pt-plugins/PT-Plugin-Plus/releases] 支持自动更新，action自动编译的 crx 是最新的但是不会自动更新。因此目前推荐是使用 pre-release通道。
+- 目前 [pre-release](https://github.com/pt-plugins/PT-Plugin-Plus/releases) 支持自动更新，action自动编译的 crx 是最新的但是不会自动更新。因此目前推荐是使用 pre-release通道。
 - 目前 release 已经不会再释放新的版本。见 <https://github.com/pt-plugins/PT-Plugin-Plus/discussions/1200>
 - `Google Chrome 73` 之后的版本以及 `Edge` 如需安装 `crx` ，请先添加白名单（仅适用于 `Windows` ），否则会出现 `该扩展程序未列在 Chrome 网上应用店中，并可能是在您不知情的情况下添加的。` 的提示，并且无法正常使用，如下图所示：
 

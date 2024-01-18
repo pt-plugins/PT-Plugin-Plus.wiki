@@ -77,7 +77,9 @@
 |dataCellSelector   | string |       | **1.5.2.0c04091+**<br/>数据格子选择器，默认为 `> td` |
 | firstDataRowIndex | number |       | **1.4.5 +**<br/>指定数据表格中第一行数据索引，默认为 `1`                                                                                                                                                            |
 | fieldIndex        | object |       | **1.4.5 +**<br/>数据字段在表格中的列索引，默认都为 `-1` ，表示字段不可用。<br/>允许的字段列表：title, time, size, seeders, leechers, completed, comments, author, category, url, link, progress, status ；<br/>例：<br/>{"title": 1, "url": 1} |
-| loggedRegex       | string |       | **1.4.5 +**<br/>用于验证是否已登录的正则表达式                                                                                                                                                                                                 |
+| loggedRegex       | string |       | **1.4.5 +**<br/>用于验证是否已登录的正则表达式
+| skipIMDbId        | boolean|       | 用于是否跳过IMDb搜索
+|skipNonLatinCharacters|boolean|       | 用于是否跳过非拉丁字符搜索                                                                                                                                                                                        |
 
 
 

@@ -4,6 +4,7 @@
   - [开发之前](#开发之前)
   - [快速开始](#快速开始)
   - [相关命令说明](#相关命令说明)
+  - [开发构造](#开发构造)
   - [分支说明](#分支说明)
   - [目录结构](#目录结构)
   - [目录结构说明](#目录结构说明)
@@ -19,7 +20,7 @@
 ## 开发之前
 
 - 在参与开发之前，请确认已安装并会使用以下工具：
-  - [nodejs](https://nodejs.org) v14 - 16.X [2022-12-04后的版本可以使用17以上的版本编译](https://github.com/ronggang/PT-Plugin-Plus/issues/918)
+  - [nodejs](https://nodejs.org) v20 +
   - [yarn](https://yarnpkg.com) v1.15 +
   - [git](https://git-scm.com/) v2.0 +
 - 同时，您需要有一个 `github` 账号；
@@ -64,14 +65,23 @@
 * `yarn build`
   - 生成可发布的项目到 dist 目录，该目录可用于 Chrome 扩展；
 
-* `yarn dev`
-  - 生成测试文件到 dist 目录，该目录可用于 Chrome 扩展
+## 开发构造
 
-- `yarn serve`
-  - 运行页面调试，仅用于调试用户界面，其他功能无法使用；
+默认情况下， `yarn build` 构造的 `dist` 目录并不会启用watch mode来跟踪对代码的实时更改。
+（鉴于Vite的构造速度和 npm-run-all 的并发构建，我们不建议使用该模式）
+你需要另外操作如下：
 
-- `yarn dev-s`
-  - 运行后台测试，仅调试用户界面时需要同时运行后台支持，否则界面加载会失败；
+1. 安装 `cross-env` 和 `npm-run-all` 命令，可以全局安装或在项目下安装为dev依赖，具体如下
+
+```bash
+yarn global add cross-env npm-run-all 或 yarn add -d cross-env npm-run-all
+```
+
+2. 使用cross-env指定NODE_ENV环境，并使用 `npm-run-all -p dev:*` 或者 `run-p dev:*` 同时运行所有dev构建脚本
+
+```bash
+cross-env NODE_ENV=development npm-run-all -p dev:*
+```
 
 ## 分支说明
 
@@ -101,7 +111,7 @@
 │  ├─ interface
 │  ├─ options
 │  └─ service
-├─ webpack
+├─ vite
 └─ ...
 ```
 
@@ -137,7 +147,7 @@
     - 插件选项页面代码，如配置、搜索等；
   - service
     - 公用的一些服务类；
-- webpack
+- vite
   - 编译时的一些配置文件；
 
 

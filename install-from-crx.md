@@ -10,11 +10,11 @@
 - 添加白名单方法如下：
   - 以管理员身份开启一个 `cmd` 或者 `Powershell` 命令行窗口；
   - 执行以下代码：
-    # Google
+    ### Google
     ```bat
     reg add HKLM\SOFTWARE\Policies\Google\Chrome\ExtensionInstallAllowlist /v 99999 /t reg_sz /d dmmjlmbkigbgpnjfiimhlnbnmppjhpea /f 
     ```
-    # Edge
+    ### Edge
     ```bat
     reg add HKLM\SOFTWARE\Policies\Microsoft\Edge\ExtensionInstallAllowlist /v 99999 /t reg_sz /d dmmjlmbkigbgpnjfiimhlnbnmppjhpea /f 
     ```
@@ -42,6 +42,8 @@
     ![](images/chrome_2019-12-23_15-25-45.png)
   
   - 此时即可按以下步骤正常安装和使用 `crx` 包，并且不再出现 `该扩展程序未列在 Chrome 网上应用店中` 之类的提示；
+  ### etc
+     https://github.com/brave/brave-browser/issues/2457
 ## Mac
 见这里
 https://github.com/ronggang/PT-Plugin-Plus/discussions/1066

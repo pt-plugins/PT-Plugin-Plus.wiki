@@ -12,15 +12,33 @@ PT 助手 Plus，是一款浏览器插件（Browser Extensions），一个可以
 > 如无法显示图片，可前往 https://www.processon.com/view/link/5ea0360b5653bb6efc642b46 进行查看。
 
 ## 已支持的浏览器
-- [Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/ekhingnlcjebipkdcgkkheigmljefepn)
-- 及其他基于 `Chromium` 内核的浏览器
+本扩展基于 `Manifest V2` 规范编写。由于谷歌政策，从**2025年6月**起，`Chromium 127` 开始将不能再使用Manifest V2规范的插件。  
+部分国产浏览器（例如QQ浏览器、360极速浏览器等）因内核版本较低会不受影响。
+- 如何查看我使用的浏览器内核版本？
+  - 方法一：查看[这个网页](https://www.index0.cn/core/)
+  - 方法二：通过浏览器地址栏直接查看  
+    在浏览器地址栏输入：
+    ```shell
+     chrome://version/
+    ```
+    部分浏览器因魔改程度不同可能无法使用此方法
+  - 方法三：通过 `navigator.userAgent` 查看（开发者工具）  
+    1. 按 `F12`（或 `Ctrl+Shift+I`）打开 开发者工具。
+    2. 切换到 Console（控制台） 选项卡。
+    3. 输入以下命令并回车：
+        ```javascript
+        navigator.userAgent
+        ```
+    4. 输出结果会包含浏览器内核信息，例如：
+       ```
+       Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36 Edg/126.0.0.0
+       ```
+       其中 `Chrome/126.0.0.0` → Chromium 内核版本  
 
-## 已被下架的浏览器
-- `Google Chrome`
-  - 2019.11 月，因不符合 `Google` 审核政策被下架，详见 [#318](https://github.com/ronggang/PT-Plugin-Plus/issues/318)
-  
-- `Firefox` 
-  - 2020.01 月，因不符合 `Mozilla` 审核政策被下架。
+- 我已经无法使用了，应该怎么办？
+  - 建议更换为基于 `Manifest V3` 规范编写的 [PT-Depiler](https://github.com/pt-plugins/PT-depiler)
+  - 通过 [从 zip 安装与更新](install-from-zip) 继续使用
+  - 降低浏览器版本 **(极不推荐)**
 
 ## 功能
 
@@ -52,7 +70,6 @@ PT 助手 Plus，是一款浏览器插件（Browser Extensions），一个可以
 
 ## 安装与更新
 
-
 - [从 crx 安装与更新](install-from-crx)
 - [从 zip 安装与更新](install-from-zip)
 - [在手机上安装](install-on-mobile-phone)(不做支持)
@@ -83,8 +100,15 @@ PT 助手 Plus，是一款浏览器插件（Browser Extensions），一个可以
 - [配合 Reseed 使用](used-with-reseed) (`v1.4.0+`)
 
 ## 常见问题
+
 - [常见问题](frequently-asked-questions)
 - [如何查看插件的操作过程](how-to-open-background-page)
 
+## 一些教程
+
+- [站点](tutorial#Site)
+- [功能](tutorial#Features)
+
 ## 对于开发人员
+
 - [开发指引](developer)

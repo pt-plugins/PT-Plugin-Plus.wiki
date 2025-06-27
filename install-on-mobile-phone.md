@@ -16,7 +16,7 @@
 
 ## Docker
 > 注意：助手不是独立的 `App` ，并非封装于Docker中，而是依托于_浏览器 in Docker_运行。
-* [kasmweb/chrome](https://hub.docker.com/r/kasmweb/chrome/)
+* [kasmweb/chrome](https://hub.docker.com/r/kasmweb/chrome/) | [教程](https://github.com/pt-plugins/PT-Plugin-Plus/blob/json/docs/%E5%80%9F%E5%8A%A9%E6%B5%8F%E8%A7%88%E5%99%A8%E8%BF%9C%E7%A8%8B%E4%BD%BF%E7%94%A8PT-Plugin%20Plus.md)
 
 ## 安装方法
 - [从 zip 安装与更新](install-from-zip)

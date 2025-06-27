@@ -1,12 +1,19 @@
 # Site
 ## M-Team
-[图片教程](images/馒头新架构添加至PTPP.png)
+[图片教程](https://github.com/pt-plugins/PT-Plugin-Plus/blob/json/docs/images/%E9%A6%92%E5%A4%B4%E6%96%B0%E6%9E%B6%E6%9E%84%E6%B7%BB%E5%8A%A0%E8%87%B3PTPP.png?raw=true)
 
 ## 无法刷新个人数据
-由于站点开启了CF 5s盾（也就是访问站点时看到的 check your browser before accessing abcdef.com）导致PTPP刷新/访问时受阻。该问题由站点设置导致，无关PTPP任何设置。
-
+由于站点开启了CF 5s盾（也就是访问站点时看到的 `check your browser before accessing abcdef.com` ）导致PTPP刷新/访问时受阻。该问题由站点设置导致，无关PTPP任何设置。
 - 解决方法：
 手动访问一次站点，待5s盾通过后返回PTPP进行刷新/搜索。但因站点5s盾再次出现的间隔时间不同，可能需要每次使用前手动访问一次。
+
+## 站点网址发生变动或访问站点时PTPP工具栏消失
+因网址变动 或 您使用的站点地址与PT助手收录地址不符时会导致PT助手无法读取到站点数据且访问站点时工具栏消失 详见[站点定义字段说明](https://github.com/ronggang/PT-Plugin-Plus/wiki/config-site)
+- 解决方法：
+将你正在使用的域名添加至 `站点设置 - 站点CDN列表`
+![image](https://github.com/user-attachments/assets/6b06d40b-4c4f-4ab8-a11c-96246f3e46fe)  
+假设浏览器显示地址为 `https://ptpp.chrome-extension.com/index.php`，那么只需要填入 `https://ptpp.chrome-extension.com`
+
 
 # Features
 ## 添加媒体库

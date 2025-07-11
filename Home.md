@@ -37,7 +37,20 @@ PT 助手 Plus，是一款浏览器插件（Browser Extensions），一个可以
        其中 `Chrome/126.0.0.0` → Chromium 内核版本  
 
 - 我已经无法使用了，应该怎么办？
-  - 建议更换为基于 `Manifest V3` 规范编写的 [PT-Depiler](https://github.com/pt-plugins/PT-depiler)
+  - 更换为基于 `Manifest V3` 规范编写的 [PT-Depiler](https://github.com/pt-plugins/PT-depiler)(**推荐**)
+  - 开启浏览器内置选项  
+       先开启
+       ```
+       chrome://flags/#temporary-unexpire-flags-m137                     [Enabled]
+       ```
+       再设置
+       ```
+       chrome://flags/#extension-manifest-v2-deprecation-warning         [Disabled]
+       chrome://flags/#extension-manifest-v2-deprecation-disabled        [Disabled]
+       chrome://flags/#extension-manifest-v2-deprecation-unsupported     [Disabled]
+       chrome://flags/#allow-legacy-mv2-extensions                       [Enabled]
+       ```
+       最后重启chrome
   - 通过 [从 zip 安装与更新](install-from-zip) 继续使用(**不推荐**，本插件后续无更新)
   - 降低浏览器版本 **(极不推荐)**
 

@@ -14,7 +14,7 @@ PT 助手 Plus，是一款浏览器插件（Browser Extensions），一个可以
 ## 已支持的浏览器
 本扩展基于 `Manifest V2` 规范编写。由于谷歌政策，从**2025年6月**起，`Chromium 127` 起的版本将不能再使用 `Manifest V2` 规范的插件。  
 部分国产浏览器（例如QQ浏览器、360极速浏览器等）因内核版本较低可能不受影响。
-- 如何查看我使用的浏览器内核版本？
+### 如何查看我使用的浏览器内核版本？
   - 方法一：查看[这个网页](https://www.index0.cn/core/)
   - 方法二：通过浏览器地址栏直接查看  
     在浏览器地址栏输入：
@@ -36,7 +36,7 @@ PT 助手 Plus，是一款浏览器插件（Browser Extensions），一个可以
        ```
        其中 `Chrome/126.0.0.0` → Chromium 内核版本  
 
-- 我已经无法使用了，应该怎么办？
+### 我已经无法使用了，应该怎么办？
   - 更换为基于 `Manifest V3` 规范编写的 [PT-Depiler](https://github.com/pt-plugins/PT-depiler)(**推荐**)
   - 开启浏览器内置选项  
        先开启
